@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T04:46:16.744Z",
+  "updatedAt": "2026-12-01T00:29:49.673Z",
   "githubProjects": [
     {
       "id": "fetch-repo-1209966933",
       "name": "rea",
       "owner": "morluto",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 483612,
-      "forks": 117311,
+      "stars": 484791,
+      "forks": 117543,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -23,8 +23,8 @@
       "name": "openclaw",
       "owner": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 395449,
-      "forks": 83034,
+      "stars": 395486,
+      "forks": 83037,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -40,8 +40,8 @@
       "name": "superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 330028,
-      "forks": 29411,
+      "stars": 330805,
+      "forks": 29485,
       "language": "Shell",
       "category": "agent",
       "tags": [
@@ -57,8 +57,8 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "description": "The agent that grows with you",
-      "stars": 267051,
-      "forks": 60707,
+      "stars": 267285,
+      "forks": 60791,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -73,9 +73,9 @@
       "id": "fetch-repo-787076358",
       "name": "firecrawl",
       "owner": "firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "stars": 213105,
-      "forks": 11322,
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 213762,
+      "forks": 11372,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -91,8 +91,8 @@
       "name": "n8n",
       "owner": "n8n-io",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 212506,
-      "forks": 61702,
+      "stars": 212625,
+      "forks": 61710,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -108,8 +108,8 @@
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "stars": 188233,
-      "forks": 45821,
+      "stars": 188234,
+      "forks": 45817,
       "language": "Python",
       "category": "llm",
       "tags": [
@@ -125,8 +125,8 @@
       "name": "prompts.chat",
       "owner": "f",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 178895,
-      "forks": 22778,
+      "stars": 178960,
+      "forks": 22790,
       "language": "MDX",
       "category": "llm",
       "tags": [
@@ -142,7 +142,7 @@
       "name": "stable-diffusion-webui",
       "owner": "AUTOMATIC1111",
       "description": "Stable Diffusion web UI",
-      "stars": 165430,
+      "stars": 165414,
       "forks": 30977,
       "language": "Python",
       "category": "image",
@@ -159,8 +159,8 @@
       "name": "dify",
       "owner": "langgenius",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162128,
-      "forks": 25596,
+      "stars": 162175,
+      "forks": 25611,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -176,8 +176,8 @@
       "name": "open-webui",
       "owner": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 159832,
-      "forks": 23192,
+      "stars": 159905,
+      "forks": 23197,
       "language": "Svelte",
       "category": "llm",
       "tags": [
@@ -193,8 +193,8 @@
       "name": "JavaGuide",
       "owner": "Snailclimb",
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "stars": 159713,
-      "forks": 46085,
+      "stars": 159730,
+      "forks": 46083,
       "language": "JavaScript",
       "category": "research",
       "tags": [
@@ -210,8 +210,8 @@
       "name": "spec-kit",
       "owner": "github",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 152972,
-      "forks": 13742,
+      "stars": 153142,
+      "forks": 13760,
       "language": "Python",
       "category": "research",
       "tags": [
@@ -227,8 +227,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 150166,
-      "forks": 25209,
+      "stars": 150203,
+      "forks": 25216,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -244,8 +244,8 @@
       "name": "ComfyUI",
       "owner": "Comfy-Org",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 149268,
-      "forks": 17819,
+      "stars": 149370,
+      "forks": 17839,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -260,197 +260,196 @@
   "aiNews": [
     {
       "id": "fetch-paper-0",
-      "title": "Multimodal Scaling Laws for Task &amp; Data-Optimized Models of Visual Cortex",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
       "source": "arXiv.org",
       "date": "2026-11-27",
-      "description": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and mo...",
-      "category": "image",
+      "description": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions th...",
+      "category": "agent",
       "tags": [
         "Research",
-        "ImageGen"
+        "Agent"
       ],
-      "url": "http://arxiv.org/abs/2611.36740v1",
-      "hotScore": 81,
-      "content": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and modalities, making it difficult to determine robust scaling trends. Here, we systematically investigate the scaling laws of model-to-brain alignment across 8 neural datasets (spanning electrophysiology, fMRI, EEG, and MEG) and over 600 models with diverse architectures and pretraining configurations. We report three scaling trends: (1) Pretraining saturation: Alignment improves with pretraining compute and data scale but saturates across all recording modalities. (2) Complementary fine-tuning: Hybrid task &amp; neural data optimization yields consistent improvements in alignment that generalize across datasets and modalities. (3) Mapping scaling: Increasing the number of neural samples to fit model-to-brain mappings yields log-linear gains with the largest impact on alignment. Finally, we propose a novel subject-shared cross-attention mapping which drastically reduces parameter count and improves alignment. Taken together, these results establish multimodal scaling laws that guide resource allocation for next-generation brain models."
+      "url": "http://arxiv.org/abs/2611.37957v1",
+      "hotScore": 88,
+      "content": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use."
     },
     {
       "id": "fetch-paper-1",
-      "title": "MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
       "source": "arXiv.org",
-      "date": "2026-05-28",
-      "description": "Recent progress in task-optimized neural networks has established encoding models as a powerful tool for predicting brain responses to naturalistic stimuli, yet most existing approaches rely on unimodal representations. The emergence of omn...",
-      "category": "llm",
+      "date": "2026-11-27",
+      "description": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: dri...",
+      "category": "agent",
       "tags": [
         "Research",
-        "LLM"
+        "Agent"
       ],
-      "url": "http://arxiv.org/abs/2605.29850v2",
-      "hotScore": 93,
-      "content": "Recent progress in task-optimized neural networks has established encoding models as a powerful tool for predicting brain responses to naturalistic stimuli, yet most existing approaches rely on unimodal representations. The emergence of omni-modal foundation models and rich multimodal neural datasets enables encoding models that jointly integrate visual, auditory, and linguistic information across subjects. We introduce MIRAGE, a brain encoding framework for predicting whole-brain fMRI responses to naturalistic audiovisual stimuli with paired transcripts. MIRAGE extracts representations from a single pretrained omni-modal backbone through three modality-specific cross-attention modules whose latent queries adaptively aggregate features across the backbone's 48 layers, and combines them through a transformer-based brain encoder and a subject-specific linear head over the cortical parcels. MIRAGE achieves state-of-the-art results on the CNeuroMod/Algonauts out-of-distribution benchmark. Within the Qwen-Omni family, controlled comparisons show that natively fused features outperform post-hoc fusion of independently extracted unimodal streams at every architectural level and backbone scale, and retain a small but consistent advantage over a depth- and representation-matched control. The frozen representation also transfers to held-out participants and to two external movie-watching fMRI datasets. Beyond predictive accuracy, the learned attention weights are directly inspectable: each modality's gating module discovers a distinct depth profile over the backbone, and each modality traces a distinct, anatomically structured pattern across cortex. Together, these results establish adaptive layer-wise aggregation of natively multimodal features as a generalizable, interpretable, and accurate approach for whole-brain encoding."
+      "url": "http://arxiv.org/abs/2611.37955v1",
+      "hotScore": 89,
+      "content": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance."
     },
     {
       "id": "fetch-paper-2",
-      "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
       "source": "arXiv.org",
-      "date": "2026-11-26",
-      "description": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The abilit...",
-      "category": "image",
-      "tags": [
-        "Research",
-        "ImageGen"
-      ],
-      "url": "http://arxiv.org/abs/2611.36734v1",
-      "hotScore": 86,
-      "content": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The ability of unified audio models to generate both text and audio raises a natural question: can these models generate their own training data and use it to improve themselves? We introduce Crossfeed, a post-training framework that improves the understanding, judging, and generation capabilities of a unified audio model with zero external data and no teacher models. In this framework, the model synthesizes non-speech sound and speech from self-generated captions, transcripts, and dialogue scripts. By constructing labeled data and preference pairs from its own outputs, the model trains itself to improve all three capabilities. We also find that self-merging, which retains half of each fine-tuning update, leads to more consistent improvements across model capabilities. Experiments on UNISON and Audex-2B show that Crossfeed improves performance on most benchmarks spanning understanding, judging, and generation."
-    },
-    {
-      "id": "fetch-paper-3",
-      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
-      "source": "arXiv.org",
-      "date": "2026-11-26",
-      "description": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to have overtly persuasive conversations. In...",
-      "category": "llm",
-      "tags": [
-        "Research",
-        "LLM"
-      ],
-      "url": "http://arxiv.org/abs/2611.36730v1",
-      "hotScore": 85,
-      "content": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to have overtly persuasive conversations. In a preregistered eight-week field experiment, we randomly assigned 3,160 participants to a custom-built chatbot that stealthily argued against their prior view on an economic policy whenever the topic naturally arose, an unmodified chatbot, or an unmodified chatbot followed by one overtly persuasive conversation. Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations; one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item. Because chatbots cannot force users into overt persuasion, survey experiments likely overstate the persuasive risk AI poses to democracies."
-    },
-    {
-      "id": "fetch-paper-4",
-      "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
-      "source": "arXiv.org",
-      "date": "2026-11-26",
-      "description": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, or sequential chains) should improve perf...",
-      "category": "llm",
-      "tags": [
-        "Research",
-        "LLM"
-      ],
-      "url": "http://arxiv.org/abs/2611.36726v1",
-      "hotScore": 88,
-      "content": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, or sequential chains) should improve performance. We test this on WMT14 En-De translation with a small decoder-only Transformer, evaluating ten communication approaches across seven axes. We find no clear evidence that any variant improves over standard MoE, though modest sample sizes limit power to detect small effects; several degrade validation perplexity. We hypothesize that message passing between parallel experts may duplicate the implicit mixing that the router's weighted output combination already performs. We then study a mechanism that instead changes the expert's input: applying the same router-selected expert twice in sequence. This modification, expert depth, achieves 7.4% lower validation perplexity at matched FLOPs and equal epochs across five seeds; a wall-clock-matched baseline trained longer reaches lower perplexity, so this is a FLOP-efficiency result, not a wall-clock one. Capacity ablations associate the gain with the second pass, not added width; representation analyses characterize it as a contracting, anti-aligned correction, not fixed-point refinement; and single-seed dense controls suggest the depth benefit at this scale is not MoE-specific. At a doubled FLOP budget, depth stacks productively with top-2 routing, outperforming a deeper dense model matched in FFN FLOPs (single seed), while adding inter-expert messages to this configuration yields no benefit in one matched-seed control, consistent with the mixing-redundancy hypothesis, though alternatives are not ruled out. In this setting, the value of sparse routing appears to lie in combining expert selection and diversity with deeper per-expert processing, not in explicit inter-expert communication."
-    },
-    {
-      "id": "fetch-paper-5",
-      "title": "For Your Eyes Only: Evaluating Coordination Between Isolated Language Model Instances",
-      "source": "arXiv.org",
-      "date": "2026-09-16",
-      "description": "As model-generated content is increasingly consumed by other model instances in automated workflows, a practically important question arises: can a model embed a signal in natural language that an independent instance of the same model can ...",
-      "category": "llm",
-      "tags": [
-        "Research",
-        "LLM"
-      ],
-      "url": "http://arxiv.org/abs/2609.19504v2",
-      "hotScore": 80,
-      "content": "As model-generated content is increasingly consumed by other model instances in automated workflows, a practically important question arises: can a model embed a signal in natural language that an independent instance of the same model can detect, relying only on shared pre-training and task instructions, without any shared memory or coordination-specific training? We introduce For Your Eyes Only, a cooperative signalling game designed to evaluate this directly. A Sender produces free-form descriptions for two words, one of which is a hidden target; an isolated Receiver must identify it. We evaluate seven contemporary models from four model families on 300 word pairs from established psycholinguistic corpora, using the Double-Pass Success Rate to control for output biases. We find that most models struggle to maintain coordination once they are required to avoid detectable signals, while one frontier model retains near-perfect performance even after such filtering. We further show that models can direct this capability toward deliberate misdirection, and that coordination is consistently weaker across architectures than within them."
-    },
-    {
-      "id": "fetch-paper-6",
-      "title": "Reflected Proximal Dynamics for Accelerated High-Accuracy Log-Concave Sampling and Beyond",
-      "source": "arXiv.org",
-      "date": "2026-10-12",
-      "description": "We study sampling from $π(x)\\propto\\mathrm e^{-V(x)}$ on $\\mathbb R^d$. The proximal sampler preserves $π$ exactly and recovers overdamped Langevin dynamics in the small-step limit, but its Gaussian resampling step discards directional info...",
+      "date": "2026-11-27",
+      "description": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements fo...",
       "category": "research",
       "tags": [
         "Research"
       ],
-      "url": "http://arxiv.org/abs/2610.16248v2",
-      "hotScore": 84,
-      "content": "We study sampling from $π(x)\\propto\\mathrm e^{-V(x)}$ on $\\mathbb R^d$. The proximal sampler preserves $π$ exactly and recovers overdamped Langevin dynamics in the small-step limit, but its Gaussian resampling step discards directional information, whereas underdamped Langevin dynamics accelerates exploration through momentum. We introduce reflected proximal dynamics, which brings directional persistence into proximal sampling by combining an exact reflection of the auxiliary variable, conditional kinetic transport, and controlled refreshment. We develop two realizations: a flux-resampled underdamped half-turn using temporary momentum and a persistent-momentum quarter-turn that carries momentum across iterations and invokes the restricted Gaussian oracle only on rare refresh steps. For smooth, strongly log-concave targets with condition number $κ$, both methods achieve total variation error $\\varepsilon$ using $\\widetilde O(\\sqrtκd^{1/4})$ expected oracle queries from a constant-$χ^2$ warm start, and $\\widetilde O(κ^{6/7}d^{1/4})$ queries end-to-end when combined with an optimized coarse-step proximal warm-up, both with polylogarithmic dependence on $1/\\varepsilon$. Finally, strong log-concavity is not essential to the mechanism: under a Poincaré inequality with gap $m$ and $-KI\\preceq\\nabla^2V\\preceqβI$, both realizations retain their warm-start guarantee in $\\widetilde O(\\sqrt{β/m}\\sqrt{1+K/m}\\,d^{1/4})$ expected oracle queries."
+      "url": "http://arxiv.org/abs/2611.37953v1",
+      "hotScore": 80,
+      "content": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how often, and how severely, PIs fail within operating windows. Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism to improve local calibration. We derive theoretical results showing that, under abrupt changes in the data distribution, LACI applies a stronger corrective update than ACI and hence can improve the calibration within operational local window. Extensive experiments on nine real-world energy datasets show that LACI improves the local calibration of ACI and its variants, along with a case study that shows that this improvement translates into lower operational costs in energy application."
     },
     {
-      "id": "fetch-paper-7",
-      "title": "MimicX: Policy-in-the-Loop Supervision Refinement for Video-Driven Humanoid Motion Tracking",
+      "id": "fetch-paper-3",
+      "title": "Native Position Reindexing for Sparse Attention",
       "source": "arXiv.org",
-      "date": "2026-10-06",
-      "description": "Human videos provide motion references for humanoid control, yet tracking may fail at brief transitions such as takeoff, landing, and support changes. These failures reveal where fixed objectives and practice distributions need revision. We...",
+      "date": "2026-11-27",
+      "description": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence dista...",
+      "category": "llm",
+      "tags": [
+        "Research",
+        "LLM"
+      ],
+      "url": "http://arxiv.org/abs/2611.37952v1",
+      "hotScore": 86,
+      "content": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points ($74.10 \\to 80.24$) and 4.40 HELMET points ($42.97 \\to 47.37$). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling."
+    },
+    {
+      "id": "fetch-paper-4",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "source": "arXiv.org",
+      "date": "2026-11-27",
+      "description": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered i...",
       "category": "image",
       "tags": [
         "Research",
         "ImageGen"
       ],
-      "url": "http://arxiv.org/abs/2610.09055v2",
-      "hotScore": 91,
-      "content": "Human videos provide motion references for humanoid control, yet tracking may fail at brief transitions such as takeoff, landing, and support changes. These failures reveal where fixed objectives and practice distributions need revision. We present MimicX, a policy-in-the-loop framework that uses execution feedback to refine supervision and select the policy from which training continues. Rollout diagnosis identifies difficult motion intervals and affected body regions, coordinating tracking rewards with reset-state sampling. Repeated verification evaluates intermediate checkpoints for uninterrupted execution progress and both world-space and root-local tracking fidelity. Across twelve motion tasks with matched warmstarts and training budgets, MimicX improves held-out completion from 83.3% to 91.7% over an existing motion-tracking baseline. At matched completion, it further reduces mean world-space body tracking error by 30.8% on Broad Jump and 18.4% on Heel-and-Toe Dance. On five video-driven collision-scene tasks, full-motion completion increases from 60% to 80%. These results demonstrate how execution feedback can guide targeted supervision refinement and verified policy continuation for more reliable humanoid motion tracking."
-    },
-    {
-      "id": "fetch-hf-2611.34920",
-      "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "source": "Hugging Face Daily",
-      "date": "2026-11-24",
-      "description": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We in...",
-      "category": "agent",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2611.34920",
-      "hotScore": 90,
-      "content": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce μ-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\\% tool-free and 65.44\\% tool-augmented success, while open-weight models remain below 20\\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, μ-Bench provides a rigorous testbed for shared voice agents."
-    },
-    {
-      "id": "fetch-hf-2611.36203",
-      "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
-      "source": "Hugging Face Daily",
-      "date": "2026-11-25",
-      "description": "Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning. Monocular approaches achieve plausible 2D alignment but incur centimeter-scale errors in absolute 3D position...",
-      "category": "image",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2611.36203",
-      "hotScore": 89,
-      "content": "Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning. Monocular approaches achieve plausible 2D alignment but incur centimeter-scale errors in absolute 3D position, whereas calibrated stereo remains vulnerable to camera tracking drift that corrupts world-space trajectories. To overcome both limitations, we present StereoHand, a unified framework that jointly resolves metric hand localization and stereo camera tracking through a shared geometric foundation model. Specifically, we fuse geometric and stereo foundation features through cross-view alignment and reliability gating to regress MANO parameters in metric camera coordinates. Simultaneously, dense matching descriptors from the same geometric backbone drive a stereo SLAM backend, constraining local rig bundle adjustment and a global keyframe graph with cross-view and temporal correspondences. Across in-domain and out-of-domain benchmarks, StereoHand reduces Abs-MPJPE from 161.05 mm for ACE-Ego-Hand to 16.24 mm on GenHumanEgo and lowers ATE RMSE by 90.3% relative to stereo DROID-SLAM on EgoSuite. Ultimately, by coupling feed-forward geometric priors with explicit stereo constraints, StereoHand delivers accurate, globally consistent hand trajectories for embodied learning."
-    },
-    {
-      "id": "fetch-hf-2611.35081",
-      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-      "source": "Hugging Face Daily",
-      "date": "2026-11-24",
-      "description": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation ...",
-      "category": "image",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2611.35081",
+      "url": "http://arxiv.org/abs/2611.37948v1",
       "hotScore": 88,
-      "content": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km."
+      "content": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining."
     },
     {
-      "id": "fetch-hf-2611.35672",
-      "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
+      "id": "fetch-paper-5",
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "source": "arXiv.org",
+      "date": "2026-11-27",
+      "description": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows ...",
+      "category": "research",
+      "tags": [
+        "Research"
+      ],
+      "url": "http://arxiv.org/abs/2611.37947v1",
+      "hotScore": 84,
+      "content": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abstentions on i.i.d. instances. This model lies between classical statistical learning, governed by the VC dimension, and adversarial online learning, governed by the Littlestone dimension. Unlike prior work, which has largely focused on the realizable setting, we consider an agnostic formulation that allows arbitrary labels. We present an online algorithm that guarantees sublinear excess misclassification error and sublinear abstention error, against oblivious and adaptive adversaries, for function classes that admit bounded bracketing number witnessed by brackets of bounded VC dimension. Our algorithm is distribution-independent and does not require prior knowledge of the distribution. As corollaries, we obtain new learning guarantees for halfspaces (linear classifiers) and richer classes such as feed-forward neural networks with threshold activations."
+    },
+    {
+      "id": "fetch-paper-6",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "source": "arXiv.org",
+      "date": "2026-11-27",
+      "description": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training fro...",
+      "category": "llm",
+      "tags": [
+        "Research",
+        "LLM"
+      ],
+      "url": "http://arxiv.org/abs/2611.37942v1",
+      "hotScore": 91,
+      "content": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. PocketRL combines two ideas. First, we project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by a QR factorisation, which we call ActGRA, and show that such a basis retains far more of the gradient than the random projections used in prior work. Second, we propose training on 16-bit weights with half an extra byte per weight that carries the rounding error, which prevents small updates from being lost. The same 16-bit weights are used for inference, which saves further memory. Together, these methods reduce memory use for training a 7B model by 84%. This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models. PocketRL also reduces the cost of a 27B training step by more than 77% compared with similar code bases. We open-source our PocketRL code base."
+    },
+    {
+      "id": "fetch-paper-7",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "source": "arXiv.org",
+      "date": "2026-11-27",
+      "description": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coor...",
+      "category": "agent",
+      "tags": [
+        "Research",
+        "Agent"
+      ],
+      "url": "http://arxiv.org/abs/2611.37941v1",
+      "hotScore": 81,
+      "content": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io"
+    },
+    {
+      "id": "fetch-hf-2611.35321",
+      "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
       "source": "Hugging Face Daily",
-      "date": "2026-11-25",
-      "description": "Adapting a deployed retrieval encoder can improve domain quality while degrading general retrieval and making existing corpus embeddings incompatible. We introduce Complementary Subspace Expansion (CoSE), which preserves the frozen encoder'...",
-      "category": "tooling",
+      "date": "2026-11-24",
+      "description": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erron...",
+      "category": "image",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2611.35672",
-      "hotScore": 87,
-      "content": "Adapting a deployed retrieval encoder can improve domain quality while degrading general retrieval and making existing corpus embeddings incompatible. We introduce Complementary Subspace Expansion (CoSE), which preserves the frozen encoder's output and appends a complementary channel trained with both blended and standalone retrieval losses. An inference-time blending weight controls the domain--general trade-off, with a frozen endpoint that preserves every legacy score. Across four domains and three seeds, CoSE trains 6.4M parameters and keeps all reported general benchmark means across three training seeds within 4.8 percentage points of Frozen at equal channel weighting, while validation-selected weights improve domain retrieval over Frozen. Complementary-channel truncation and partial branching provide storage and encoding-cost trade-offs. Serving benchmarks and comparisons with two-table alternatives characterize the deployment trade-off: CoSE retains an auditable legacy-score endpoint within one expanded representation, at the cost of additional compute and corpus backfill."
+      "url": "https://huggingface.co/papers/2611.35321",
+      "hotScore": 90,
+      "content": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reasoning steps. Existing vision-based OPD methods reweight or redirect the distillation signal toward image content, leaving individual visual claims in the teacher's reasoning unverified. We propose Visual Verification for On-Policy Distillation (VV-OPD), which checks whether the image supports the visual claims made at each step of the teacher's reasoning. VV-OPD uses the verification results to construct contrastive pairs that train the student policy to favor reasoning steps grounded in visual evidence. Across eight benchmarks, VV-OPD improves over OPD by 6.86 points on mathematical reasoning and 4.37 points on general multimodal reasoning, while reducing step-level visual evidence errors by 3.34 and 2.34 points, respectively. Our findings suggest that step-level visual verification can make distillation more reliable by reducing the propagation of teacher errors while improving the student's final-answer accuracy."
     },
     {
-      "id": "fetch-hf-2611.36564",
-      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "id": "fetch-hf-2611.37957",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
       "source": "Hugging Face Daily",
-      "date": "2026-11-25",
-      "description": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each gener...",
+      "date": "2026-11-26",
+      "description": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions th...",
       "category": "agent",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2611.36564",
+      "url": "https://huggingface.co/papers/2611.37957",
+      "hotScore": 89,
+      "content": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use."
+    },
+    {
+      "id": "fetch-hf-2611.26835",
+      "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+      "source": "Hugging Face Daily",
+      "date": "2026-11-22",
+      "description": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal ...",
+      "category": "llm",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2611.26835",
+      "hotScore": 88,
+      "content": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-training protocols for language models. We achieve this by two simple yet critical contributions: i) we propose a novel non-expanding gated continued fraction inspired architectural component to replace feedforward layers in established language model architectures that may use vanilla multilayer perceptrons or gated linear units or (vanilla/gated) experts in mixture-of-experts (MoE) type architectures. ii) We propose a way to re-implement divisions -- the non-linearity in these architectures -- in terms of logarithms and exponentials. By experimenting on different language modeling architectures such as GPT-2, Llama-3, Mamba-2 and (nano) Llama-MoE we find that our proposed architecture performs similarly or significantly better than the continued fraction architecture proposed in prior work along with having higher throughput. In addition, our re-implementation of divisions makes training of deeper CoFrGeNets stable without the need for incremental training which was proposed in prior work as a means to stabilize training, but added notable complexity to existing large language model training implementations. Code is available at http://github.com/IBM/CoFrNets"
+    },
+    {
+      "id": "fetch-hf-2611.37461",
+      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+      "source": "Hugging Face Daily",
+      "date": "2026-11-26",
+      "description": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently ...",
+      "category": "image",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2611.37461",
+      "hotScore": 87,
+      "content": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods come with correspondences by design but miss fine details and motions that the template does not capture, dynamic Gaussian methods track primitives that do not lie on a surface, and canonical-deformation methods relate the frames only through deformations into a canonical space that are fit to each frame separately and need not agree. We present FlowSurf4D, which represents a deforming surface by a canonical signed distance field, deformation fields, and bidirectional 3D flow fields between adjacent frames that make the correspondences between frames explicit. The flow fields are supervised by optical flow, regularize the normals of adjacent frames, and are optimized jointly with the surfaces in a sliding window. Chaining the flow fields yields dense correspondences between all frames, more accurate than those obtained through the canonical space of the same model, which enables texture editing and relighting of the reconstructed 4D surfaces. On ActorsHQ and DeformingThings4D, FlowSurf4D reconstructs the most accurate surfaces among dynamic methods on every scene, with the lowest temporal consistency error on DeformingThings4D, and is competitive with per-frame static methods. On DeformingThings4D, its correspondences have a 43% lower mean geodesic error than those provided by the next best dynamic method, whose surfaces are less accurate on every scene, and on real captures they agree best with 2D point tracks in held-out cameras."
+    },
+    {
+      "id": "fetch-hf-2611.33474",
+      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+      "source": "Hugging Face Daily",
+      "date": "2026-11-23",
+      "description": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent mo...",
+      "category": "image",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2611.33474",
       "hotScore": 86,
-      "content": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro."
+      "content": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improve efficiency. We propose Streaming Tax to systematically evaluate streaming VLMs on offline tasks. Our exploration spans three core dimensions: understanding, trustworthiness, and generalization across 15 benchmarks. Our findings reveal a critical gap between offline capability preservation and practical replaceability. This gap emerges at two stages: streaming adaptation can alter trustworthy behavior even when offline understanding is largely preserved, while the native streaming protocol can introduce further performance losses. Our analyses show that some of these losses arise from restricted access to historical visual evidence and failures to deliver usable responses. Importantly, regarding safety, streaming models often leave both harmful and legitimate requests unanswered rather than genuinely refusing unsafe ones. We then propose Stream++, a training-free plugin to improve streaming VLMs on offline tasks."
     }
   ],
   "hfModels": [
@@ -459,8 +458,8 @@
       "name": "all-MiniLM-L6-v2",
       "owner": "Community",
       "fullName": "sentence-transformers/all-MiniLM-L6-v2",
-      "downloads": 159903020,
-      "likes": 6224,
+      "downloads": 158921445,
+      "likes": 6231,
       "category": "llm",
       "tags": [
         "Sentence-similarity",
@@ -475,7 +474,7 @@
       "name": "whisperkit-coreml",
       "owner": "Community",
       "fullName": "argmaxinc/whisperkit-coreml",
-      "downloads": 109093985,
+      "downloads": 107696962,
       "likes": 280,
       "category": "research",
       "tags": [
@@ -491,7 +490,7 @@
       "name": "chronos-2",
       "owner": "Community",
       "fullName": "autogluon/chronos-2",
-      "downloads": 68884288,
+      "downloads": 72600589,
       "likes": 106,
       "category": "research",
       "tags": [
@@ -507,7 +506,7 @@
       "name": "ms-marco-MiniLM-L6-v2",
       "owner": "Community",
       "fullName": "cross-encoder/ms-marco-MiniLM-L6-v2",
-      "downloads": 52687942,
+      "downloads": 52441470,
       "likes": 463,
       "category": "research",
       "tags": [
@@ -523,8 +522,8 @@
       "name": "bge-small-en-v1.5",
       "owner": "Community",
       "fullName": "BAAI/bge-small-en-v1.5",
-      "downloads": 42309414,
-      "likes": 689,
+      "downloads": 42139523,
+      "likes": 690,
       "category": "research",
       "tags": [
         "Feature-extraction",
@@ -539,8 +538,8 @@
       "name": "bge-m3",
       "owner": "Community",
       "fullName": "BAAI/bge-m3",
-      "downloads": 36740169,
-      "likes": 4048,
+      "downloads": 37143960,
+      "likes": 4052,
       "category": "research",
       "tags": [
         "Sentence-similarity",
@@ -555,8 +554,8 @@
       "name": "MiniMax-H3",
       "owner": "Community",
       "fullName": "Comfy-Org/MiniMax-H3",
-      "downloads": 33647226,
-      "likes": 2910,
+      "downloads": 33366602,
+      "likes": 2915,
       "category": "research",
       "tags": [
         "Diffusion-single-file",
@@ -570,7 +569,7 @@
       "name": "bert-base-uncased",
       "owner": "Community",
       "fullName": "google-bert/bert-base-uncased",
-      "downloads": 32417345,
+      "downloads": 32238418,
       "likes": 3096,
       "category": "research",
       "tags": [
@@ -586,8 +585,8 @@
       "name": "gpt2",
       "owner": "Community",
       "fullName": "openai-community/gpt2",
-      "downloads": 30987877,
-      "likes": 4379,
+      "downloads": 30186258,
+      "likes": 4381,
       "category": "image",
       "tags": [
         "Text-generation",
@@ -602,8 +601,8 @@
       "name": "paraphrase-multilingual-MiniLM-L12-v2",
       "owner": "Community",
       "fullName": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
-      "downloads": 24486847,
-      "likes": 1519,
+      "downloads": 24449390,
+      "likes": 1521,
       "category": "llm",
       "tags": [
         "Sentence-similarity",
@@ -617,39 +616,39 @@
   "aiGadgets": [
     {
       "id": "fetch-gadget-0",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title": "Nine European gadgets worth gifting this holiday season",
       "source": "TechCrunch Gadgets",
-      "date": "2026-11-29",
-      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin....",
+      "date": "2026-11-30",
+      "description": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life....",
       "category": "research",
       "tags": [
         "Hardware",
         "AI-Gadget"
       ],
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
       "hotScore": 99,
-      "content": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin...."
+      "content": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life...."
     },
     {
       "id": "fetch-gadget-1",
-      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "title": "Nvidia is reportedly considering &#8216;sweeping changes&#8217; to its board following the Jensen Huang crisis",
       "source": "TechCrunch Gadgets",
-      "date": "2026-11-29",
-      "description": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth c...",
+      "date": "2026-11-30",
+      "description": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy....",
       "category": "research",
       "tags": [
         "Hardware",
         "AI-Gadget"
       ],
-      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "hotScore": 92,
-      "content": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth c..."
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "hotScore": 95,
+      "content": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy...."
     },
     {
       "id": "fetch-gadget-fb1",
       "title": "Ray-Ban Meta Glasses Add Real-time Translation",
       "source": "Meta Hardware",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "description": "Meta's popular smart glasses now feature real-time audio translation and multimodal AI search that understands the world around you.",
       "category": "image",
       "tags": [
@@ -664,7 +663,7 @@
       "id": "fetch-gadget-fb2",
       "title": "Humane Launches AI Pin 2.0 with Screen Projection",
       "source": "Humane News",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "description": "Humane introduced a new version of its AI Pin featuring a brighter laser ink projection, faster responses, and offline LLM capabilities.",
       "category": "tooling",
       "tags": [
