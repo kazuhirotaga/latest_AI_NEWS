@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T08:11:54.255Z",
+  "updatedAt": "2026-12-10T01:50:33.816Z",
   "githubProjects": [
     {
       "id": "fetch-repo-1209966933",
       "name": "rea",
       "owner": "morluto",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 494052,
-      "forks": 119031,
+      "stars": 494798,
+      "forks": 119141,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -23,8 +23,8 @@
       "name": "openclaw",
       "owner": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 395891,
-      "forks": 83132,
+      "stars": 395944,
+      "forks": 83135,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -40,8 +40,8 @@
       "name": "superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 335173,
-      "forks": 29930,
+      "stars": 335519,
+      "forks": 29953,
       "language": "Shell",
       "category": "agent",
       "tags": [
@@ -57,8 +57,8 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "description": "The agent that grows with you",
-      "stars": 269463,
-      "forks": 61494,
+      "stars": 269702,
+      "forks": 61577,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -74,8 +74,8 @@
       "name": "firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 218491,
-      "forks": 11538,
+      "stars": 218712,
+      "forks": 11534,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -91,8 +91,8 @@
       "name": "n8n",
       "owner": "n8n-io",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 213591,
-      "forks": 61789,
+      "stars": 213596,
+      "forks": 61793,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -108,8 +108,8 @@
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188380,
-      "forks": 45812,
+      "stars": 188399,
+      "forks": 45805,
       "language": "Python",
       "category": "llm",
       "tags": [
@@ -125,8 +125,8 @@
       "name": "prompts.chat",
       "owner": "f",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 179590,
-      "forks": 22818,
+      "stars": 179707,
+      "forks": 22831,
       "language": "MDX",
       "category": "llm",
       "tags": [
@@ -142,8 +142,8 @@
       "name": "stable-diffusion-webui",
       "owner": "AUTOMATIC1111",
       "description": "Stable Diffusion web UI",
-      "stars": 165420,
-      "forks": 30951,
+      "stars": 165426,
+      "forks": 30945,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -159,8 +159,8 @@
       "name": "dify",
       "owner": "langgenius",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162708,
-      "forks": 25722,
+      "stars": 162740,
+      "forks": 25731,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -176,8 +176,8 @@
       "name": "open-webui",
       "owner": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 160593,
-      "forks": 23297,
+      "stars": 160669,
+      "forks": 23301,
       "language": "Svelte",
       "category": "llm",
       "tags": [
@@ -193,8 +193,8 @@
       "name": "JavaGuide",
       "owner": "Snailclimb",
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "stars": 159832,
-      "forks": 46071,
+      "stars": 159840,
+      "forks": 46072,
       "language": "JavaScript",
       "category": "research",
       "tags": [
@@ -210,8 +210,8 @@
       "name": "spec-kit",
       "owner": "github",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 154668,
-      "forks": 13888,
+      "stars": 154839,
+      "forks": 13896,
       "language": "Python",
       "category": "research",
       "tags": [
@@ -227,8 +227,8 @@
       "name": "ComfyUI",
       "owner": "Comfy-Org",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 150585,
-      "forks": 18051,
+      "stars": 150676,
+      "forks": 18055,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -244,8 +244,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 150575,
-      "forks": 25263,
+      "stars": 150591,
+      "forks": 25259,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -270,7 +270,7 @@
         "Agent"
       ],
       "url": "http://arxiv.org/abs/2608.14490v2",
-      "hotScore": 87,
+      "hotScore": 93,
       "content": "We present a Test-time World-model Inference (Twin) system, in which a frontier coding agent writes an executable world model for completing continual learning tasks, such as ARC-AGI-3 games. Traditional approaches hand-engineer such models, one custom design per task. Each game hides its rules and goal, and our system constructs them from simulation and interaction alone. Its inductive prior over grid games is strong enough to recover the true transitions of the game and the goal on nearly all levels. Replay validation happens in a twin world model. The harness enforces that an action is not made until the program reproduces every previous observed game transition. Each mismatch between a world model prediction and the actual action result becomes a counterexample that is used to repair the world model. Twin clears 179 out of 183 levels (97.8%), and does so more efficiently than humans in 158 out of 179 levels (88.3%). The system infers the goal before any reward on 156 of the levels it clears (87.2%), and in the remaining levels automatically discovers the goal by search. The benchmark scores completion and action efficiency, between 0 and 100, against humans playing each game for the first time. Played directly, the base model scores only 7.8%; an off-the-shelf harness increases it to 61.1%, whereas our twin world model increases the same base model to 93.3%, clearing 23 out of 25 games. Building a usable world model is simpler than anticipated, whereas the harder problem is inferring the right goal."
     },
     {
@@ -285,7 +285,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2609.08345v2",
-      "hotScore": 89,
+      "hotScore": 80,
       "content": "Multi-view images enable 2D Vision-Language Models (VLMs) to reason about 3D scenes, but they also produce many redundant visual tokens, increasing inference cost. Moreover, retaining all tokens is not always necessary: a smaller, carefully selected set can reduce redundancy while preserving reasoning performance. To this end, we introduce CoVeR, a deterministic, training-free token selection method based on 3D spatial coverage. Given posed RGB-D views, CoVeR first selects representative tokens from occupied voxels and then expands the selection using farthest-point sampling until a specified token budget is reached. This two-stage approach preserves coverage of the observed scene while providing an exact per-scene token count. Extensive experiments show CoVeR outperforms prior SOTAs on all three 3D reasoning benchmarks and generalizes as a plug-and-play module tested across four VLMs. Notably, with only $\\approx$8% of visual tokens, it preserves 93.5% of full-token performance, surpassing SOTA by 3.9 percentage points on average across benchmarks. Project Page: https://humansensinglab.github.io/CoVeR"
     },
     {
@@ -300,7 +300,7 @@
         "Agent"
       ],
       "url": "http://arxiv.org/abs/2612.13684v1",
-      "hotScore": 80,
+      "hotScore": 94,
       "content": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io"
     },
     {
@@ -330,7 +330,7 @@
         "Agent"
       ],
       "url": "http://arxiv.org/abs/2612.13675v1",
-      "hotScore": 81,
+      "hotScore": 90,
       "content": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost."
     },
     {
@@ -345,7 +345,7 @@
         "Agent"
       ],
       "url": "http://arxiv.org/abs/2612.13673v1",
-      "hotScore": 92,
+      "hotScore": 84,
       "content": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make."
     },
     {
@@ -360,7 +360,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2608.17286v2",
-      "hotScore": 89,
+      "hotScore": 87,
       "content": "Compute-optimal scaling laws guide the training of frontier language models yet remain largely unexplored for visual generation. We present a systematic scaling law study for text-to-image diffusion models using Abra, a controlled family of flow-matching transformers trained across three orders of magnitude worth of compute ($10^{19}$ to $10^{22}$ FLOPs), reaching significantly larger compute budgets than previous works. We demonstrate that diffusion models scale just as predictably as language models but require far more data to train optimally: compute optimality occurs at approximately $200$ image tokens per parameter, ten times the Chinchilla compute-optimal prescription for LLMs. We show that unlike language models, diffusion models are robust to overtraining and that practitioners should err on the side of more data rather than a larger model. Finally, we show that this predictability extends beyond training loss to generative quality metrics, optimal CFG settings, representation quality, and even the shape of the training curves, which collapse onto a universal form."
     },
     {
@@ -375,83 +375,83 @@
         "LLM"
       ],
       "url": "http://arxiv.org/abs/2502.07272v6",
-      "hotScore": 81,
+      "hotScore": 80,
       "content": "Genomic foundation models hold promise for prediction and sequence design, yet key assumptions underlying their development remain insufficiently tested. We introduce GENERator, an autoregressive genomic foundation model, and a unified framework for evaluating tokenization, architecture and context utilization. GENERator combines functional-context training on 386 billion nucleotides of eukaryotic DNA with 6-mer tokenization and a Transformer backbone. Sequence recovery and variant effect prediction show that 6-mer modeling supports accurate base-level inference with efficient sequence processing. In the tested 6-mer configurations, the Transformer achieves lower training loss than Mamba-2 and StripedHyena2 at matched training data, time and FLOPs. We distinguish advertised from effective context: many models lose accuracy as inputs lengthen, highlighting the gap between accepting long inputs and understanding long contexts. We further evaluate predictive performance against measured computational cost using a cost-effective frontier. Under this criterion, GENERator matches or exceeds Evo2 in multiple settings at substantially lower inference cost. Supervised adaptation yields competitive genomic benchmark performance and coding DNA whose translated proteins exhibit plausible predicted structures. Reporter assays validate promoter-specific enhancer design and a prospective cell-type-specific workflow: all thirty designs, ten per target, are active in their intended cells, with selective enhancers obtained for each of three human cell types. These results challenge assumptions in genomic modeling and establish an efficient, experimentally grounded resource for prediction and design. Public models, code and evaluation resources support wider adoption of genomic AI. Code and resources: https://github.com/GenerTeam/GENERator."
     },
     {
-      "id": "fetch-hf-2612.08251",
-      "title": "Off-Policy Hindsight Distillation",
+      "id": "fetch-hf-2612.12957",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
       "source": "Hugging Face Daily",
-      "date": "2026-12-03",
-      "description": "Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OP...",
+      "date": "2026-12-07",
+      "description": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its...",
       "category": "agent",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.08251",
+      "url": "https://huggingface.co/papers/2612.12957",
       "hotScore": 90,
-      "content": "Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies a dense, per-token signal from a teacher's log-probabilities. However, it requires a teacher trained in a separate run and a second set of student rollouts, roughly doubling training cost. We propose Off-Policy Hindsight Distillation (OPHD), which obtains a dense signal within a single GRPO run. A teacher trains with GRPO as usual, while the student generates no rollouts of its own and instead replays the teacher's batches in order, with importance weighting to correct for the off-policy data. At fixed intervals, the teacher checkpoint is frozen as a look-ahead teacher that has already trained on the batches the student replays. This teacher scores every token with a bounded, normalized advantage that can train the student on its own or shape the verifiable task reward without reversing its sign. We extend the method to multiple domains (MOPHD), with one online teacher per domain. On Qwen3-8B across instruction following, search QA, and τ^2-bench, MOPHD improves mean accuracy by +3.2 points (9% relative) over GRPO and +2.0 points (5% relative) over multi-teacher OPD, at 1.15x GRPO's training time versus 1.99x for MOPD. With a single teacher, verifier-shaped OPHD improves τ^2-bench multi-turn tool use by +8.5 points (28% relative) over GRPO in mixed-domain training at 1.19x its cost, and by +5.5 points (16% relative) in single-domain training at 1.24x its cost. OPHD is a drop-in replacement for GRPO that requires no pre-trained teacher to get dense rewards."
+      "content": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26times on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23times on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents."
     },
     {
-      "id": "fetch-hf-2612.09310",
-      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-05",
-      "description": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative ...",
-      "category": "image",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2612.09310",
-      "hotScore": 89,
-      "content": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability."
-    },
-    {
-      "id": "fetch-hf-2612.06285",
-      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "id": "fetch-hf-2612.12068",
+      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
       "source": "Hugging Face Daily",
       "date": "2026-12-06",
-      "description": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots an...",
-      "category": "agent",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2612.06285",
-      "hotScore": 88,
-      "content": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should be designed for jointly from the outset. We instantiate this view with an API-first framework for agentic phone control, called FireAnt: target applications are mocked as lightweight FastAPI servers rather than full GUI stacks, giving a cheap, scalable substrate for data generation and training; the agent plans and acts exclusively over these structured APIs, never over pixels; and a Portable Action Layer reconciles the interface differences between this mocked training-time environment and the real, on-device target environment, so the same policy deploys to either without retraining. Our harness is also flexible and enables different common agentic functionalities (like context management or safety). Training with the mock environments and the Portable Action Layer, the resulting policy Pareto-dominates the GUI-grounded and frontier general-purpose baselines in success rate versus efficiency on both MobileWorld and MobileGym++, and we show it enables efficient control of real phone applications under the memory and latency constraints of on-device deployment."
-    },
-    {
-      "id": "fetch-hf-2612.12298",
-      "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-07",
-      "description": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion d...",
-      "category": "agent",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2612.12298",
-      "hotScore": 87,
-      "content": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric motion decoder makes each frame depend on motion generated after it. To measure such leaks, we propose an end-to-end look-ahead audit that replaces the audio after a cut point with noise and finds the first output frame that changes. Using this approach, we show that even state-of-the-art causal models depend on future speech, one of them by at least 6.9 s. We also propose UpBeat, a streaming co-speech motion model with zero audio look-ahead, built on causally streamed speech representations and a causal residual-VQ motion decoder. To address the missing future context, we introduce on-policy privileged distillation, which trains UpBeat on its own guided rollouts with a token-level KL divergence to an offline teacher that observes the future speech context, while UpBeat observes only past speech. At inference, uncertainty-adaptive guidance lets the model rely more on speech when unsure what comes next. In addition, we build E3D-Online, an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric. Our experiments show that on E3D-Online, UpBeat doubles the speech-motion retrieval accuracy of the strongest prior method, EMAGE (33.2% vs. 16.6%), although EMAGE observes 2 s of future speech. It also removes the 67 ms lag of our online baseline without distillation. On BEAT2, UpBeat outperforms StreamTalk run with zero look-ahead in FGD, and its beat consistency is closer to real motion than that of the offline EMAGE and LoM."
-    },
-    {
-      "id": "fetch-hf-2612.13205",
-      "title": "JanusWorld: Your World Generator is Also a World Memorizer",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-07",
-      "description": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may o...",
+      "description": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and classical systems need ...",
       "category": "image",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.13205",
+      "url": "https://huggingface.co/papers/2612.12068",
+      "hotScore": 89,
+      "content": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and classical systems need initial values for both. We present One-VIO, a learned visual-inertial odometry that starts without intrinsics or extrinsics and estimates them online, for any lens. It tracks the unrectified images through one camera model valid beyond 180 degrees. A lens prior learned from over ten thousand real lens calibrations reduces the ambiguity between focal length and distortion. Since the camera and the IMU rotate by the same angle, the gyroscope constrains the focal length before the camera-IMU rotation is known. An inertial back-end then estimates the rotation, lever arm, and time offset from identity. With the official calibration, One-VIO is as accurate as the best visual-inertial systems on most of the seven datasets and fails on fewer sequences than any of them. Without calibration, it tracks more than twice as many held-out sequences as the best of them and ranks among the most accurate even against systems given the official calibration. Code, lens prior, training renders, and benchmark will be released at https://rvp-group.github.io/one-vio/."
+    },
+    {
+      "id": "fetch-hf-2612.07966",
+      "title": "A Simple World Action Model",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-03",
+      "description": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, ...",
+      "category": "research",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.07966",
+      "hotScore": 88,
+      "content": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an L_1 loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and π_{0.5}. Thanks to FAR's algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/"
+    },
+    {
+      "id": "fetch-hf-2612.11879",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-06",
+      "description": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and...",
+      "category": "tooling",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.11879",
+      "hotScore": 87,
+      "content": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of different pre-training settings, we find that task vector transfer can equip pre-training checkpoints with post-training capabilities. However, the score gap from SFT-then-Eval tends to grow as the target moves farther from the anchor, while checkpoint ranking consistency generally improves with later anchors. Our analysis of model weight patterns finds that the task vector is nearly orthogonal to the pre-training weight change, its norm varies little across checkpoints, and task vectors from later checkpoints cluster more closely in parameter space. Under the assumption that parameter space proximity reflects benchmark performance similarity, these patterns are consistent with the observed results. We further explore two strategies with distinct objectives. PCA-guided task vector correction improves prediction accuracy when reusing task vectors and yields results closest to SFT-then-Eval among five correction baselines. Continued SFT from a target checkpoint initialized with a transferred task vector reduces training compute, approaching SFT-then-Eval results with only 22\\% of the full SFT compute on average. It also improves checkpoint ranking consistency from 0.39 to 0.43 compared with direct task vector transfer."
+    },
+    {
+      "id": "fetch-hf-2612.11416",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-06",
+      "description": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a S...",
+      "category": "agent",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.11416",
       "hotScore": 86,
-      "content": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while separate encoders require aligning their outputs with the generator's feature space. In contrast to these approaches, our core idea is to make the world generator its own memorizer. Memory writing and reading share a pretrained video diffusion transformer, so memory is formed within the feature space of the model that later uses it for generation. Its generative priors from large-scale video pretraining help compress history into representations suited to generation, while sharing reuses the generator's full capacity without additional memory encoder parameters. We introduce JanusWorld with a two-pass training strategy that encodes historical chunks independently in parallel, then uses their accumulated memory for joint prediction and reconstruction to learn both the retention and use of historical information. At inference, the final denoising call integrates memory compression into generation by producing both video and compact memory without a separate encoding pass. On MBench, JanusWorld outperforms the strongest baseline by 7.56 points. On MIND, it reduces LPIPS by 16.7% over the strongest LPIPS baseline."
+      "content": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points."
     }
   ],
   "hfModels": [
@@ -461,7 +461,7 @@
       "owner": "Community",
       "fullName": "sentence-transformers/all-MiniLM-L6-v2",
       "downloads": 151141535,
-      "likes": 5884,
+      "likes": 5891,
       "category": "llm",
       "tags": [
         "Sentence-similarity",
@@ -470,6 +470,22 @@
       ],
       "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
       "hotScore": 100
+    },
+    {
+      "id": "fetch-model-autogluon--chronos-2",
+      "name": "chronos-2",
+      "owner": "Community",
+      "fullName": "autogluon/chronos-2",
+      "downloads": 106869788,
+      "likes": 43,
+      "category": "research",
+      "tags": [
+        "Time-series-forecasting",
+        "Chronos-forecasting",
+        "Safetensors"
+      ],
+      "url": "https://huggingface.co/autogluon/chronos-2",
+      "hotScore": 98
     },
     {
       "id": "fetch-model-argmaxinc--whisperkit-coreml",
@@ -485,22 +501,6 @@
         "Whisperkit"
       ],
       "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-      "hotScore": 98
-    },
-    {
-      "id": "fetch-model-autogluon--chronos-2",
-      "name": "chronos-2",
-      "owner": "Community",
-      "fullName": "autogluon/chronos-2",
-      "downloads": 103075739,
-      "likes": 43,
-      "category": "research",
-      "tags": [
-        "Time-series-forecasting",
-        "Chronos-forecasting",
-        "Safetensors"
-      ],
-      "url": "https://huggingface.co/autogluon/chronos-2",
       "hotScore": 96
     },
     {
@@ -541,7 +541,7 @@
       "owner": "Community",
       "fullName": "BAAI/bge-m3",
       "downloads": 37729722,
-      "likes": 3670,
+      "likes": 3672,
       "category": "research",
       "tags": [
         "Sentence-similarity",
@@ -556,8 +556,8 @@
       "name": "MiniMax-H3",
       "owner": "Community",
       "fullName": "Comfy-Org/MiniMax-H3",
-      "downloads": 33521291,
-      "likes": 2791,
+      "downloads": 33494946,
+      "likes": 2796,
       "category": "research",
       "tags": [
         "Diffusion-single-file",
@@ -572,7 +572,7 @@
       "owner": "Community",
       "fullName": "openai-community/gpt2",
       "downloads": 31619609,
-      "likes": 3796,
+      "likes": 3800,
       "category": "image",
       "tags": [
         "Text-generation",
@@ -604,7 +604,7 @@
       "owner": "Community",
       "fullName": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
       "downloads": 23340980,
-      "likes": 1401,
+      "likes": 1400,
       "category": "llm",
       "tags": [
         "Sentence-similarity",
@@ -618,93 +618,48 @@
   "aiGadgets": [
     {
       "id": "fetch-gadget-0",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "source": "TechCrunch Gadgets",
-      "date": "2026-12-08",
-      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ...",
-      "category": "agent",
-      "tags": [
-        "Hardware",
-        "AI-Gadget"
-      ],
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "hotScore": 97,
-      "content": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ..."
-    },
-    {
-      "id": "fetch-gadget-1",
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "source": "TechCrunch Gadgets",
-      "date": "2026-12-08",
-      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear....",
+      "date": "2026-12-09",
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world....",
       "category": "research",
       "tags": [
         "Hardware",
         "AI-Gadget"
       ],
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "hotScore": 89,
-      "content": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear...."
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "hotScore": 90,
+      "content": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world...."
     },
     {
-      "id": "fetch-gadget-2",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "id": "fetch-gadget-1",
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
       "source": "TechCrunch Gadgets",
-      "date": "2026-12-08",
-      "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic....",
+      "date": "2026-12-09",
+      "description": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has...",
       "category": "image",
       "tags": [
         "Hardware",
         "AI-Gadget"
       ],
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "hotScore": 95,
-      "content": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic...."
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "hotScore": 96,
+      "content": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has..."
     },
     {
-      "id": "fetch-gadget-3",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "id": "fetch-gadget-2",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else&#8217;s, too",
       "source": "TechCrunch Gadgets",
-      "date": "2026-12-08",
-      "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown...",
+      "date": "2026-12-09",
+      "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy....",
       "category": "research",
       "tags": [
         "Hardware",
         "AI-Gadget"
       ],
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "hotScore": 93,
-      "content": "Canva is hoping to attract more users with its Cora assistant after growth slowdown..."
-    },
-    {
-      "id": "fetch-gadget-4",
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI&#8217;s fundamental cybersecurity problem",
-      "source": "TechCrunch Gadgets",
-      "date": "2026-12-08",
-      "description": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers....",
-      "category": "agent",
-      "tags": [
-        "Hardware",
-        "AI-Gadget"
-      ],
-      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "hotScore": 88,
-      "content": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers...."
-    },
-    {
-      "id": "fetch-gadget-5",
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-      "source": "TechCrunch Gadgets",
-      "date": "2026-12-08",
-      "description": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions....",
-      "category": "research",
-      "tags": [
-        "Hardware",
-        "AI-Gadget"
-      ],
-      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-      "hotScore": 94,
-      "content": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions...."
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "hotScore": 99,
+      "content": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy...."
     }
   ]
 }
