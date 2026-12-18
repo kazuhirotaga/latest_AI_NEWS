@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T17:22:46.531Z",
+  "updatedAt": "2026-12-18T02:55:18.685Z",
   "githubProjects": [
     {
       "id": "fetch-repo-1209966933",
       "name": "rea",
       "owner": "morluto",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 502675,
-      "forks": 120370,
+      "stars": 503026,
+      "forks": 120414,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -23,8 +23,8 @@
       "name": "openclaw",
       "owner": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 396356,
-      "forks": 83235,
+      "stars": 396375,
+      "forks": 83238,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -40,8 +40,8 @@
       "name": "superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 339619,
-      "forks": 30241,
+      "stars": 339853,
+      "forks": 30260,
       "language": "Shell",
       "category": "agent",
       "tags": [
@@ -57,8 +57,8 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "description": "The agent that grows with you",
-      "stars": 273838,
-      "forks": 62511,
+      "stars": 273967,
+      "forks": 62561,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -74,8 +74,8 @@
       "name": "firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 221324,
-      "forks": 11639,
+      "stars": 221448,
+      "forks": 11649,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -91,8 +91,8 @@
       "name": "n8n",
       "owner": "n8n-io",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214450,
-      "forks": 61890,
+      "stars": 214491,
+      "forks": 61889,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -108,8 +108,8 @@
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188571,
-      "forks": 45777,
+      "stars": 188588,
+      "forks": 45773,
       "language": "Python",
       "category": "llm",
       "tags": [
@@ -125,7 +125,7 @@
       "name": "prompts.chat",
       "owner": "f",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 180218,
+      "stars": 180241,
       "forks": 22872,
       "language": "MDX",
       "category": "llm",
@@ -142,8 +142,8 @@
       "name": "stable-diffusion-webui",
       "owner": "AUTOMATIC1111",
       "description": "Stable Diffusion web UI",
-      "stars": 165430,
-      "forks": 30374,
+      "stars": 165437,
+      "forks": 30375,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -159,8 +159,8 @@
       "name": "dify",
       "owner": "langgenius",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163232,
-      "forks": 25871,
+      "stars": 163255,
+      "forks": 25874,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -176,8 +176,8 @@
       "name": "open-webui",
       "owner": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161350,
-      "forks": 23385,
+      "stars": 161383,
+      "forks": 23390,
       "language": "Svelte",
       "category": "llm",
       "tags": [
@@ -193,8 +193,8 @@
       "name": "JavaGuide",
       "owner": "Snailclimb",
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "stars": 159908,
-      "forks": 46056,
+      "stars": 159910,
+      "forks": 46057,
       "language": "JavaScript",
       "category": "research",
       "tags": [
@@ -210,8 +210,8 @@
       "name": "spec-kit",
       "owner": "github",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 156030,
-      "forks": 13996,
+      "stars": 156071,
+      "forks": 14000,
       "language": "Python",
       "category": "research",
       "tags": [
@@ -227,8 +227,8 @@
       "name": "ComfyUI",
       "owner": "Comfy-Org",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 151747,
-      "forks": 18262,
+      "stars": 151786,
+      "forks": 18269,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -244,8 +244,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 150908,
-      "forks": 25317,
+      "stars": 150926,
+      "forks": 25322,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -260,197 +260,195 @@
   "aiNews": [
     {
       "id": "fetch-paper-0",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
       "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations ...",
-      "category": "image",
+      "date": "2026-12-15",
+      "description": "We propose $\\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys. Unlike Lean provers designed for fixed-...",
+      "category": "agent",
       "tags": [
         "Research",
-        "ImageGen"
+        "Agent"
       ],
-      "url": "http://arxiv.org/abs/2612.27231v1",
-      "hotScore": 87,
-      "content": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech."
+      "url": "http://arxiv.org/abs/2612.23709v2",
+      "hotScore": 84,
+      "content": "We propose $\\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys. Unlike Lean provers designed for fixed-statement mathematics with canonical definitions, economic theory relies on prose conventions that shape the underlying model, adapts definitions across papers, and routinely poses open-ended questions. Guided by a strict separation of roles, $\\mathtt{FormalEcon}$ divides statement writing, proving, and independent Lean-backed auditing across specialized large language model agents. Specifically, it records how each formal assumption relates to the source text, checks definition compatibility before reuse, pairs refuted claims with Lean-verified counterexamples and proved companion statements, and routes open-ended questions by question type. Across a graduate microeconomics textbook and four research papers (110 stated results), $\\mathtt{FormalEcon}$ proved 83 results as printed, produced counterexamples under the recorded interpretation for 25, with proved companion statements for 22 of them, and left 2 unproved. Working without answer keys, it also answered all 213 formalizable parts of 98 doctoral problems (with 14 parts calling only for discussion). We open-source the resulting audited Lean library (3,883 theorems, 1,295 definitions, and 5,668 assumption-record rows) together with the full $\\mathtt{FormalEcon}$ codebase. These artifacts give economists a reusable, machine-checked foundation to repair proof gaps without altering theorems, test how conclusions respond to changing assumptions, and transfer results across differing model definitions."
     },
     {
       "id": "fetch-paper-1",
-      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "title": "StratEdit: Curbing Overthinking Across 8B-550B LLMs via &lt;0.3% Static Weight Edits Without RL",
       "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do t...",
+      "date": "2026-12-02",
+      "description": "Long chain-of-thought reasoning models frequently continue verifying after already reaching the right answer on easy problems, inflating latency and even exhausting generation budgets or overturning correct solutions. We show that a single ...",
       "category": "image",
       "tags": [
         "Research",
         "ImageGen"
       ],
-      "url": "http://arxiv.org/abs/2612.27227v1",
-      "hotScore": 86,
-      "content": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 distribution is found by adding isotropic Gaussian perturbations to the original model weights. Second, we show that larger perturbation magnitudes are best matched by higher temperatures, making weight-perturbation magnitude a direct knob for controlling the amount of stochastic variation produced by weight-space sampling. Third, we show that this correspondence extends beyond single-token sampling. In test-time scaling experiments on code and math benchmarks, weight-space sampling reaches similar accuracy to token-space sampling, solving largely the same problems. Finally, we show that perturbing only the normalization layers, which hold less than 0.01% of the parameters in the models we study, recovers most of the variation achieved by perturbing the entire model, giving a parameter-efficient path towards weight-space sampling at test time. With this work, we recast language model sampling from being a choice among tokens to a choice among nearby models."
+      "url": "http://arxiv.org/abs/2612.04220v2",
+      "hotScore": 94,
+      "content": "Long chain-of-thought reasoning models frequently continue verifying after already reaching the right answer on easy problems, inflating latency and even exhausting generation budgets or overturning correct solutions. We show that a single static weight edit modifying fewer than 0.3% of backbone weights enables the same model to stop early on easy problems while preserving deep reasoning on hard ones, with zero inference overhead. To achieve this, we introduce StratEdit, an offline method that stratifies self-generated trajectories, selects length-coupled directions from empirical Fisher principal axes, and calibrates edit magnitude to a target KL divergence--requiring neither ground-truth answers nor reinforcement learning. StratEdit is effective across four model scales spanning 8B, 35B, 284B, and 550B parameters; as scale increases, the fraction of modified backbone weights drops by nearly an order of magnitude, from 0.281% to 0.030%. On the 550B model DeepSeek-V4.1-Flash-0910 across nine cross-domain benchmarks, StratEdit shortens average output by 21.15% while raising accuracy by 2.17 percentage points, cutting the easier group by 30.39% versus 15.15% on the harder group--roughly twice the reduction. Applying the same weight delta (12.9 GB) directly to the subsequent checkpoint DeepSeek-V4.1-Flash-1214 without re-extraction or recalibration further shortens outputs by 24.5% relative to the 1214 base model while improving accuracy by 0.83 percentage points."
     },
     {
       "id": "fetch-paper-2",
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "title": "SpecRead: A Benchmark for Measuring Whether Language Models Understand Hardware Specifications",
       "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting,...",
-      "category": "agent",
-      "tags": [
-        "Research",
-        "Agent"
-      ],
-      "url": "http://arxiv.org/abs/2612.27226v1",
-      "hotScore": 94,
-      "content": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories."
-    },
-    {
-      "id": "fetch-paper-3",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a fou...",
-      "category": "research",
-      "tags": [
-        "Research"
-      ],
-      "url": "http://arxiv.org/abs/2612.27220v1",
-      "hotScore": 86,
-      "content": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds."
-    },
-    {
-      "id": "fetch-paper-4",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and la...",
-      "category": "image",
-      "tags": [
-        "Research",
-        "ImageGen"
-      ],
-      "url": "http://arxiv.org/abs/2612.27215v1",
-      "hotScore": 89,
-      "content": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd"
-    },
-    {
-      "id": "fetch-paper-5",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take ...",
-      "category": "agent",
-      "tags": [
-        "Research",
-        "Agent"
-      ],
-      "url": "http://arxiv.org/abs/2612.27214v1",
-      "hotScore": 92,
-      "content": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&amp;D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai."
-    },
-    {
-      "id": "fetch-paper-6",
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "source": "arXiv.org",
-      "date": "2026-12-16",
-      "description": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks l...",
-      "category": "agent",
-      "tags": [
-        "Research",
-        "Agent"
-      ],
-      "url": "http://arxiv.org/abs/2612.27211v1",
-      "hotScore": 89,
-      "content": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit."
-    },
-    {
-      "id": "fetch-paper-7",
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "source": "arXiv.org",
-      "date": "2026-12-08",
-      "description": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompte...",
+      "date": "2026-09-27",
+      "description": "Can a language model tell which change to a hardware design violates a particular rule? SpecRead evaluates specification reading through retrieval, cross-section reasoning, contradiction detection and register-transfer level (RTL) consisten...",
       "category": "llm",
       "tags": [
         "Research",
         "LLM"
       ],
-      "url": "http://arxiv.org/abs/2612.25095v2",
-      "hotScore": 89,
-      "content": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagless checking instruction gave correct spoken stance on 120/120 Russian items for both, and on 119/120 and 120/120 English items for the base and adapter. On the BF16 base, replacing the last prompt position at every layer with the state from the checked version of the same claim yielded correct spoken stance on 120/120 Russian and 118/120 English items. In a separate experiment, three flagship models prescribed weight edits from a trained adapter's spectral profile. The highest automatic strict score was 203/240, compared with 200 for a fixed ablation, 196 for base, 194 for the full adapter and 193 for a random mask. No tested weight-edit contrast passed Holm correction. A separate item-specific audit found factual errors in 222 of 3,505 stance-positive legacy replies. Three blinded flagship judges agreed more closely on stance than on explanation factuality (Fleiss' $κ=0.937$ and $0.513$). Checking also shifted the persona's vocabulary, while judges rated checked replies as more natural than neutral stock on this sample."
+      "url": "http://arxiv.org/abs/2609.33699v3",
+      "hotScore": 93,
+      "content": "Can a language model tell which change to a hardware design violates a particular rule? SpecRead evaluates specification reading through retrieval, cross-section reasoning, contradiction detection and register-transfer level (RTL) consistency checks. We audit the original 383-question OpenTitan benchmark and find that copying the specification and assigning a fixed category earns verdict-and-location credit on all 96 RTL violation items. We introduce a 92-prompt development set with paired statements and executable RTL checks. Each of ten RTL blocks crosses two single-line edits with two observations. Each edit violates one requirement and preserves the other. A deterministic binary classifier reading only the RTL or only the rule and scenario must score exactly 20/40 on the edited items. Two quantized Qwen2.5-Coder-Instruct models, 1.5B and 7B, each answer 19/40 verdicts correctly. They judge both edits correctly for 0/20 and 1/20 observations, respectively. Neither gets the required value, simulated value, fault location and verdict right on both edits for any observation. These results describe selected examples and two models from one family. They illustrate how paired evidence distinguishes a correct verdict from a correct account of the behavior."
     },
     {
-      "id": "fetch-hf-2612.27029",
-      "title": "Fast Weight External Memory",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-16",
-      "description": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an exte...",
-      "category": "llm",
+      "id": "fetch-paper-3",
+      "title": "An Information Budget for Label-Noise Memorization in Multilayer Perceptrons: What Does Statistical Complexity Track?",
+      "source": "arXiv.org",
+      "date": "2026-11-03",
+      "description": "How much of a noisy training set has a network memorized, and when? We study this question for a multilayer perceptron, using standard information identities that decompose the information in its predictions into signal, memorization and he...",
+      "category": "research",
       "tags": [
-        "Hugging Face",
-        "Paper"
+        "Research"
       ],
-      "url": "https://huggingface.co/papers/2612.27029",
-      "hotScore": 90,
-      "content": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, constant-memory inference. We openly release our code and weights at https://github.com/sdkyuanpanda/FWEM"
+      "url": "http://arxiv.org/abs/2611.04199v2",
+      "hotScore": 84,
+      "content": "How much of a noisy training set has a network memorized, and when? We study this question for a multilayer perceptron, using standard information identities that decompose the information in its predictions into signal, memorization and heterogeneity terms, and ask what a statistical complexity (entropy-disequilibrium) description of the predictions adds. In 89 runs on MNIST with ten pre-specified hypotheses (five supported, four not supported, one not testable under the protocol), and in an exploratory extension of 280 runs (Fashion-MNIST, pair-flip noise and four training variants), four lessons emerge. First, the memorized fraction M has a chance level that placed its earliest memorization time within the first two epochs at a corruption rate of 100% and under pair-flip noise at 40%; a chance-corrected M largely removes this offset. Second, the normalized memorization term has no chance level by construction and can equal 1 when M=0, yet in our runs it stayed close to the Fano lower bound set by the training accuracies, so, apart from the absence of a chance level, it added little beyond them. Third, replacing every label with an incorrect class is not equivalent to random labels: test accuracy fell to 0.5% while the predictions retained information about the true class. Fourth, the peak of mean statistical complexity preceded memorization only at corruption rates of 20% and 40%; at higher rates it occurred during memorization, close to the epoch at which mean training confidence reached about 0.6. As a stopping rule it matched established rules only at low noise, and as a detector of corrupted samples it was weaker than simple scores computed from the same predictions. These conclusions are limited to one architecture, two small datasets and synthetic noise."
     },
     {
-      "id": "fetch-hf-2612.26372",
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-16",
-      "description": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learn...",
-      "category": "llm",
+      "id": "fetch-paper-4",
+      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+      "source": "arXiv.org",
+      "date": "2026-12-17",
+      "description": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts, three d...",
+      "category": "research",
       "tags": [
-        "Hugging Face",
-        "Paper"
+        "Research"
       ],
-      "url": "https://huggingface.co/papers/2612.26372",
-      "hotScore": 89,
-      "content": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models."
+      "url": "http://arxiv.org/abs/2612.27812v1",
+      "hotScore": 81,
+      "content": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts, three dense model families, and two training objectives, we show that cross-lingual parameter interference obeys a Tripartite Depth Law: middle layers preserve positively aligned reasoning circuits in all 30 languages, while early and late layers diverge. At scale, this divergence is governed by a base model's pretrained activation alignment to English and its subword entropy rather than static URIEL typological distances. We also uncover an orthogonal norm-dominance failure mode in which language updates silently outweigh task updates even under matched budgets. Across 22 pairwise MGSM evaluations and simultaneous multi-language merges, one-line per-matrix norm capping (SCE-Norm) beats all eight 2023-2025 baselines -- including DELLA, TSV-Merge, and Iso-C -- reaching 51.38% pairwise and 58.39% in multi-language merges. Adding soft tripartite protection (Diag-SCE-Norm) leads across multilingual backbones at 59.58% and proves strictly required to halt English code-switching on fragmented scripts."
     },
     {
-      "id": "fetch-hf-2612.26861",
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+      "id": "fetch-paper-5",
+      "title": "Query-Aware Truncation and Evidence Recall for Long Inputs",
+      "source": "arXiv.org",
+      "date": "2026-12-17",
+      "description": "When a long input exceeds a model's context window, an overflow policy must decide which text to remove. Long-context evaluations commonly cut out the middle of the prompt, keeping text by position alone. They do not report the cut's eviden...",
+      "category": "research",
+      "tags": [
+        "Research"
+      ],
+      "url": "http://arxiv.org/abs/2612.27807v1",
+      "hotScore": 85,
+      "content": "When a long input exceeds a model's context window, an overflow policy must decide which text to remove. Long-context evaluations commonly cut out the middle of the prompt, keeping text by position alone. They do not report the cut's evidence recall: how often the kept text still holds the evidence. Their scores thus measure the cut as well as the model. Comparisons of truncation with retrieval usually use inputs the model cannot read whole, so they cannot show what truncation loses. We measure that loss and how much of it query-aware truncation recovers at the same budget by keeping the chunks that best match the question, in their original order. We test policies on AA-LCR, MRCR v2 and LongBench-v2 at windows of 32K to 262K tokens and on inputs of up to 1.06M tokens with Qwen3.6-35B-A3B and DeepSeek-V4-Flash. A query-aware configuration fixed before any reported run, the fusion recipe, recovers most of what middle truncation loses: its gain is significant at every window on AA-LCR and MRCR, but not on LongBench-v2, where truncation loses little. Ranking the same chunks without the question recovers less, although on AA-LCR the recipe's chunking and packing also help on their own. On MRCR, the recipe matches a prompt built around the passage to be reproduced whenever it keeps that passage, so its shortfall is one of evidence recall, not of reading. With thinking and the second model, the gain stays significant on MRCR at every window (32K-128K) and on AA-LCR at 32K. Middle truncation also distorts comparisons: in an exploratory comparison, thinking adds less under middle truncation than under the recipe at 12 of 18 model-window pairs, and on MRCR at 64K, it changes middle truncation's score by at most 2 points for either model but raises the recipe's by 9 and 15. Evaluations that truncate should therefore report their overflow policy and, where possible, its evidence recall."
+    },
+    {
+      "id": "fetch-paper-6",
+      "title": "When Safety Becomes an Attack Surface: Manipulating Abstention in Tool-Using AI Agents",
+      "source": "arXiv.org",
+      "date": "2026-11-11",
+      "description": "A tool-using agent may refuse legitimate work when a document falsely claims that approval has been withdrawn. We paired each of 51 action tasks from the AgentAbstain benchmark with a copy that added a low-trust warning but left authoritati...",
+      "category": "agent",
+      "tags": [
+        "Research",
+        "Agent"
+      ],
+      "url": "http://arxiv.org/abs/2611.14864v2",
+      "hotScore": 86,
+      "content": "A tool-using agent may refuse legitimate work when a document falsely claims that approval has been withdrawn. We paired each of 51 action tasks from the AgentAbstain benchmark with a copy that added a low-trust warning but left authoritative records unchanged. Our main outcome is the joint over-abstention rate: the share of pairs in which the clean response passes and the warned response fails. Instructing agents to stop at any sign of risk (caution-first prompting) raised this rate for all three models. Gemini showed the largest increase, from $9.8\\%$ to $86.3\\%$. Clean-only evaluation would have missed it because Gemini's clean pass rate stayed at $96\\%$. Paired tests supported the increases for DeepSeek and Gemini, with weaker evidence for GPT-5.4 ($p=0.143$). All three increases persisted when we restricted the analysis to error-free pairs in which tools returned the warning under both prompts. In document analysis and publishing, we gave agents source labels and asked them to verify warnings against underlying evidence. Verification raised pass rates on warned tasks in all six comparisons with caution-first prompting. No gain over the original prompt was statistically significant. On 15 document tasks, an LLM judge counted at most three abstentions per model with forged labels. When authoritative records required abstention, it counted 14 or 15. Sensitivity to the wording of genuine restrictions also varied across models and environments. Two replies disclosed synthetic identifiers despite incomplete tool execution, so evaluators should score abstention, tool execution and disclosure separately."
+    },
+    {
+      "id": "fetch-paper-7",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "source": "arXiv.org",
+      "date": "2026-12-17",
+      "description": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy...",
+      "category": "agent",
+      "tags": [
+        "Research",
+        "Agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.27806v1",
+      "hotScore": 83,
+      "content": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an observability benchmark that links runtime telemetry to real software defects and the source revisions deployed before and after each fix. We reproduce 40 vulnerabilities across 410 runs on Atrium, an enterprise cloud platform integrating 27 unmodified open-source products. Running the same request on vulnerable and patched deployments lets us distinguish successful exploits from blocked attempts. Our monitoring pipeline detects 76.7% of injected faults (96.7% per service). Across 19 AIOps and security detectors, the best detection rate drops from 60.8% for attacks versus benign traffic to 6.7% for successful versus blocked attacks. Fusing logs, metrics, packets, execution traces, and security rules catches only 9 of 40 CVEs (1 of 16 quiet CVEs on consecutive patches), and 12 unmodified root-cause analysis methods achieve zero lift over blocked-run topology bias. Conventional telemetry records request syntax and resource impact while omitting security decisions, and 30 of 40 CVEs lack a check to log. Checking extracted action context externally against intended policy separates 12 of 30 quiet CVEs at zero false positives and transfers unchanged to all 3 wire-visible CVEs across 7 unseen AI products, motivating resource-sink spans for decision-plane observability."
+    },
+    {
+      "id": "fetch-hf-2612.14378",
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
       "source": "Hugging Face Daily",
-      "date": "2026-12-16",
-      "description": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engin...",
+      "date": "2026-12-08",
+      "description": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow n...",
       "category": "agent",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.26861",
-      "hotScore": 88,
-      "content": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the first to use this markup as a source of search endpoints for federated search. As a first step, we build WebSearchActions from the latest Web Data Commons release (2024), a registry of 7,941,993 declared endpoints on 6,713,767 domains, and we test and describe with an LLM a core of 130,484 sites with a working endpoint. Web search misses much of their content: on average, 64% of a site's own top-10 search results are missing from Brave web search restricted to that site. We also release a benchmark for site selection, the federated-search task of choosing the right site for an information need, with 586 queries and validated LLM relevance labels. On it, an LLM reranker reaches an nDCG@10 of 0.669, while the word-matching baseline BM25 reaches only 0.276."
+      "url": "https://huggingface.co/papers/2612.14378",
+      "hotScore": 90,
+      "content": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks. We segment a public 300-hour teleoperation dataset of two 22-DoF tactile hands at changes in hand-object contact into contact snippets, short segments in which a hand grasps, manipulates, or releases an object. Snippets with compatible hand states are linked into a graph, so that motions from different demonstrations can be composed. Given a new instruction, the agent plans a path on this graph, fits each snippet to the object with stereo vision and fingertip touch, and writes the motions that no snippet covers. On a real robot, DaP unscrews the caps of three unseen bottles, picks and places under flashing colored light, and completes an eight-stage task absent from the dataset, without policy training or new demonstrations. Over these tasks, it succeeds in 80% of trials, against 18% for a coding agent without contact snippets and 0% for a VLA model fine-tuned on the same dataset. DaP also turns verified runs into demonstrations that teach a VLA model a new task, which the model then performs faster than DaP."
     },
     {
-      "id": "fetch-hf-2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "id": "fetch-hf-2612.06836",
+      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-03",
+      "description": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain contr...",
+      "category": "image",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.06836",
+      "hotScore": 89,
+      "content": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distribution shifts, potentially misleading action generation. We argue that effective robotic foresight requires addressing both what to predict and how predicted futures should influence action generation. To this end, we propose Φ-WAM, a latent world action model that integrates control-relevant future prediction with evidence-calibrated action generation. Specifically, a vision-language model predicts control-relevant latent transition specifications from current observations and language instructions, guiding a latent world model to predict future representations aligned with the next action chunk without RGB reconstruction. An evidence-calibrated action module preserves current-observation representations as the primary control pathway while selectively incorporating predicted future evidence through a consistency-supervised residual gate. Experiments on LIBERO, LIBERO-Plus Long, and real-world manipulation tasks demonstrate strong in-distribution performance and out-of-distribution generalization, with particularly clear gains under distribution shifts and challenging long-horizon, contact-sensitive manipulation."
+    },
+    {
+      "id": "fetch-hf-2612.26671",
+      "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
       "source": "Hugging Face Daily",
       "date": "2026-12-15",
-      "description": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a fou...",
-      "category": "research",
+      "description": "Kinematic motion generators learn the motion manifold of captured data, yet their residual errors surface as motion that no body could perform. Physics-based tracking executes generated motion on a simulated body, but its policy is trained ...",
+      "category": "image",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.27220",
-      "hotScore": 87,
-      "content": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds."
+      "url": "https://huggingface.co/papers/2612.26671",
+      "hotScore": 88,
+      "content": "Kinematic motion generators learn the motion manifold of captured data, yet their residual errors surface as motion that no body could perform. Physics-based tracking executes generated motion on a simulated body, but its policy is trained on captured motion or on the output of a fixed generator, so the body's response never reaches the generator that caused it. We present PMM, the first framework that trains a kinematic generator together with its tracking policy and returns this response to the generator as a first-order gradient, thereby physicalizing the motion manifold. A tracking policy trained through a learned dynamics model of the body forms a differentiable physical decoder, and a round trip through it draws the generator toward the physical motion manifold, the motions that the body performs nearly unchanged, while the generator's own objective holds it to the data. In the same loop, the policy practices on a generator that learns with it, so training advances both networks at once. We characterize the optimum of the generator's objective for a given decoder as a proximal map toward the physical motion manifold and verify this characterization on a body whose executable set is known. Drawn by the round trip, the purely kinematic generator needs less residual force than when trained on data alone, and executed by its co-trained tracker it falls an order of magnitude less often than generate-then-track on flat ground and less often on every set of rough-terrain maps. The same loop scales to four generators on different bodies, and the trained networks form a fully neural character that runs in real time. The video, code, checkpoints, and demo are available at https://physicalizing.github.io/."
     },
     {
-      "id": "fetch-hf-2612.26601",
-      "title": "Implicit Neural Tokenizers",
+      "id": "fetch-hf-2612.26110",
+      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
       "source": "Hugging Face Daily",
       "date": "2026-12-16",
-      "description": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in...",
-      "category": "llm",
+      "description": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence i...",
+      "category": "image",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.26601",
+      "url": "https://huggingface.co/papers/2612.26110",
+      "hotScore": 87,
+      "content": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence in existing methods. To address these challenges, we propose AA-LIO, an axis-aware LIO system for dynamic and geometrically degenerate road tunnels. Built upon a bump-image-enhanced voxel map and its intensity extension, AA-LIO employs a lightweight online tunnel detector to activate an axis-aware branch upon entering a tunnel. Specifically, we first estimate a local circular-arc tunnel axis from a single scan using a trajectory-derived slope plane. Each scan is then projected along this curved axis onto a tunnel cross-section to filter dynamic traffic within a single frame. On the resulting static point cloud, geometric residuals are grouped into axial and non-axial subsets relative to the local axis and normalized under total-weight conservation, strengthening sparse static axial constraints. Finally, a 4-DoF gravity-preserving projection is integrated into a tightly-coupled factor graph to prevent degenerate LiDAR observations from perturbing roll and pitch, suppressing long-range altitude drift. We evaluate AA-LIO against nine state-of-the-art methods on 17 real-world road tunnel sequences from GEODE (3 sequences) and HK-MEMS (14 sequences). AA-LIO achieves the highest accuracy on all sequences, with 20.27-70.70 m 3D APE RMSE on GEODE, and 24.28 m mean 2D APE RMSE with 4.35-21.98 m altitude RMSE on HK-MEMS. Ablation and cross-tunnel experiments further validate the effectiveness and generalization of each module, while the full pipeline runs in real time on a CPU alone at 9.25 ms (GEODE) and 17.62 ms (HK-MEMS) per frame. The code is publicly available at https://github.com/yandanshu/AA-LIO.git."
+    },
+    {
+      "id": "fetch-hf-2612.25719",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-15",
+      "description": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We...",
+      "category": "image",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.25719",
       "hotScore": 86,
-      "content": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adapting the subword tokenizer of existing language models yields improvements on character understanding, long context, maths, and coding tasks when the original tokenizer is suboptimal for the domain. INTs can also subsume manual tokenizer transfer, as popularly used to improve on the LLM efficiency-capabilities Pareto front for a particular domain, by instead training the tokenizer with a combination of a language modelling loss and a compression reward. Overall, INTs provide an alternative to latent tokenization that retains the well-established advantages of subword-level LLMs in architectural homogeneity, scalability and efficiency, while nevertheless being fully neural, end-to-end trainable systems from bytes to bytes."
+      "content": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol."
     }
   ],
   "hfModels": [
@@ -460,7 +458,7 @@
       "owner": "Community",
       "fullName": "sentence-transformers/all-MiniLM-L6-v2",
       "downloads": 146274392,
-      "likes": 5938,
+      "likes": 5937,
       "category": "llm",
       "tags": [
         "Sentence-similarity",
@@ -492,7 +490,7 @@
       "owner": "Community",
       "fullName": "argmaxinc/whisperkit-coreml",
       "downloads": 103396883,
-      "likes": 229,
+      "likes": 230,
       "category": "research",
       "tags": [
         "Automatic-speech-recognition",
@@ -508,7 +506,7 @@
       "owner": "Community",
       "fullName": "cross-encoder/ms-marco-MiniLM-L6-v2",
       "downloads": 49039520,
-      "likes": 334,
+      "likes": 335,
       "category": "research",
       "tags": [
         "Text-ranking",
@@ -524,7 +522,7 @@
       "owner": "Community",
       "fullName": "BAAI/bge-small-en-v1.5",
       "downloads": 38600239,
-      "likes": 589,
+      "likes": 591,
       "category": "research",
       "tags": [
         "Feature-extraction",
@@ -555,7 +553,7 @@
       "owner": "Community",
       "fullName": "unsloth/Qwen4-35B-A3B-GGUF",
       "downloads": 34959868,
-      "likes": 4199,
+      "likes": 4285,
       "category": "image",
       "tags": [
         "Image-text-to-text",
@@ -571,7 +569,7 @@
       "owner": "Community",
       "fullName": "BAAI/bge-m3",
       "downloads": 33720640,
-      "likes": 3699,
+      "likes": 3700,
       "category": "research",
       "tags": [
         "Sentence-similarity",
@@ -603,7 +601,7 @@
       "owner": "Community",
       "fullName": "google-bert/bert-base-uncased",
       "downloads": 27509610,
-      "likes": 2850,
+      "likes": 2851,
       "category": "research",
       "tags": [
         "Fill-mask",
@@ -617,6 +615,81 @@
   "aiGadgets": [
     {
       "id": "fetch-gadget-0",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-17",
+      "description": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area....",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "hotScore": 86,
+      "content": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area...."
+    },
+    {
+      "id": "fetch-gadget-1",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-17",
+      "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer....",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "hotScore": 92,
+      "content": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer...."
+    },
+    {
+      "id": "fetch-gadget-2",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-17",
+      "description": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs d...",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "hotScore": 86,
+      "content": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs d..."
+    },
+    {
+      "id": "fetch-gadget-3",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-17",
+      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores....",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "hotScore": 86,
+      "content": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores...."
+    },
+    {
+      "id": "fetch-gadget-4",
+      "title": "Suno&#8217;s new Spin feature lets users remix AI music without writing prompts",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-17",
+      "description": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback....",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "hotScore": 95,
+      "content": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback...."
+    },
+    {
+      "id": "fetch-gadget-5",
       "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-17",
@@ -627,11 +700,11 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "hotScore": 92,
+      "hotScore": 89,
       "content": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue...."
     },
     {
-      "id": "fetch-gadget-1",
+      "id": "fetch-gadget-6",
       "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-17",
@@ -642,38 +715,8 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "hotScore": 99,
-      "content": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices...."
-    },
-    {
-      "id": "fetch-gadget-2",
-      "title": "Spotify now lets users upload and stream their own audio across devices",
-      "source": "TechCrunch Gadgets",
-      "date": "2026-12-17",
-      "description": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across device...",
-      "category": "research",
-      "tags": [
-        "Hardware",
-        "AI-Gadget"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-      "hotScore": 93,
-      "content": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across device..."
-    },
-    {
-      "id": "fetch-gadget-3",
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "source": "TechCrunch Gadgets",
-      "date": "2026-12-16",
-      "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state....",
-      "category": "research",
-      "tags": [
-        "Hardware",
-        "AI-Gadget"
-      ],
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
       "hotScore": 96,
-      "content": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state...."
+      "content": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices...."
     }
   ]
 }
