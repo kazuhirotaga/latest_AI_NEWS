@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T16:08:06.785Z",
+  "updatedAt": "2026-12-20T02:35:15.382Z",
   "githubProjects": [
     {
       "id": "fetch-repo-1209966933",
       "name": "rea",
       "owner": "morluto",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 504560,
-      "forks": 120644,
+      "stars": 504860,
+      "forks": 120687,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -23,8 +23,8 @@
       "name": "openclaw",
       "owner": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 396443,
-      "forks": 83256,
+      "stars": 396475,
+      "forks": 83253,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -40,8 +40,8 @@
       "name": "superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 340756,
-      "forks": 30322,
+      "stars": 340926,
+      "forks": 30338,
       "language": "Shell",
       "category": "agent",
       "tags": [
@@ -57,8 +57,8 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "description": "The agent that grows with you",
-      "stars": 274474,
-      "forks": 62705,
+      "stars": 274614,
+      "forks": 62737,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -74,8 +74,8 @@
       "name": "firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 221891,
-      "forks": 11684,
+      "stars": 222023,
+      "forks": 11689,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -91,8 +91,8 @@
       "name": "n8n",
       "owner": "n8n-io",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214667,
-      "forks": 61897,
+      "stars": 214699,
+      "forks": 61899,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -108,8 +108,8 @@
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188616,
-      "forks": 45774,
+      "stars": 188627,
+      "forks": 45773,
       "language": "Python",
       "category": "llm",
       "tags": [
@@ -125,8 +125,8 @@
       "name": "prompts.chat",
       "owner": "f",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 180370,
-      "forks": 22883,
+      "stars": 180392,
+      "forks": 22884,
       "language": "MDX",
       "category": "llm",
       "tags": [
@@ -143,7 +143,7 @@
       "owner": "AUTOMATIC1111",
       "description": "Stable Diffusion web UI",
       "stars": 165428,
-      "forks": 30368,
+      "forks": 30371,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -159,8 +159,8 @@
       "name": "dify",
       "owner": "langgenius",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163345,
-      "forks": 25899,
+      "stars": 163358,
+      "forks": 25900,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -176,8 +176,8 @@
       "name": "open-webui",
       "owner": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161496,
-      "forks": 23408,
+      "stars": 161544,
+      "forks": 23417,
       "language": "Svelte",
       "category": "llm",
       "tags": [
@@ -192,9 +192,9 @@
       "id": "fetch-repo-132464395",
       "name": "JavaGuide",
       "owner": "Snailclimb",
-      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "stars": 159923,
-      "forks": 46053,
+      "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
+      "stars": 159920,
+      "forks": 46055,
       "language": "JavaScript",
       "category": "research",
       "tags": [
@@ -210,8 +210,8 @@
       "name": "spec-kit",
       "owner": "github",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 156254,
-      "forks": 14013,
+      "stars": 156297,
+      "forks": 14016,
       "language": "Python",
       "category": "research",
       "tags": [
@@ -227,8 +227,8 @@
       "name": "ComfyUI",
       "owner": "Comfy-Org",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 152037,
-      "forks": 18308,
+      "stars": 152088,
+      "forks": 18323,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -244,8 +244,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 150948,
-      "forks": 25338,
+      "stars": 150968,
+      "forks": 25341,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -269,7 +269,7 @@
         "Research"
       ],
       "url": "http://arxiv.org/abs/2612.29450v1",
-      "hotScore": 83,
+      "hotScore": 84,
       "content": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, highlighting their tradeoffs, and shedding light on which tasks are overall more favorable to compressed embeddings. Specifically, we find that our simple method statistically significantly outperforms the others, on average, including in comparisons against more costly and complex non-post-hoc methods. Overall, our study allows to derive practical recommendations for selecting efficient post-hoc dimensionality reduction techniques in text embedding models."
     },
     {
@@ -284,7 +284,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2612.29447v1",
-      "hotScore": 81,
+      "hotScore": 84,
       "content": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index."
     },
     {
@@ -299,7 +299,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2612.29444v1",
-      "hotScore": 93,
+      "hotScore": 90,
       "content": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks."
     },
     {
@@ -314,7 +314,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2612.29437v1",
-      "hotScore": 85,
+      "hotScore": 89,
       "content": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult."
     },
     {
@@ -329,7 +329,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2610.01908v2",
-      "hotScore": 87,
+      "hotScore": 86,
       "content": "Reinforcement learning with verifiable rewards (RLVR) improves vision-language benchmark scores even without visual information during training. With images at test, blind-trained models recover roughly half of the real-image gain at 3B and nearly four fifths at 7B. Prolonged real-image training can erode grounding while benchmark gains persist. Both findings expose the same gap: an image in the prompt is not an image in the learning signal. Our design rule, visual resolvability, asks that visual evidence be necessary for a correct answer and that the task remain learnable. We test it on counterfactual coordinate scenes in which the question stays fixed and the target is never named, so a correct answer requires finding the target in the image. With standard GRPO and correctness-and-format rewards, a 7B model raises its accuracy at finding the target (discovery) from 0.425 to 0.875 on held-out scenes denser than any it trained on, and it improves on question types it never trained on. Two controls locate the source of the gain. Replacing test images with gray canvases drops discovery to zero; training on gray canvases instead, at matched step 30 and in each of four seeds, yields essentially none of the gain even when the model is then tested with real images. The learned skill carries over to grounding tasks built independently of the training corpus. A caption that answers the training question, added to the same images, reward and budget, cuts the gain by nearly two thirds. Changing what reward requires changes what RL learns."
     },
     {
@@ -344,7 +344,7 @@
         "ImageGen"
       ],
       "url": "http://arxiv.org/abs/2612.29435v1",
-      "hotScore": 91,
+      "hotScore": 89,
       "content": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel head generates single images about four times as fast as official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point."
     },
     {
@@ -358,7 +358,7 @@
         "Research"
       ],
       "url": "http://arxiv.org/abs/2612.29429v1",
-      "hotScore": 81,
+      "hotScore": 90,
       "content": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, MuJoCo XLA, which implements MuJoCo in the tensor framework JAX, differentiates its constraint solve in reverse mode by unrolling a fixed number of solver iterations. This differentiates the path the solver took rather than the solution it reached, with memory cost that grows with the iteration count, and empirically requires further modification to obtain stable and useful gradients. We introduce \\emph{hybrid analytic differentiability}, which composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients of the full MuJoCo simulation step. Implicit differentiation of the converged solution takes one linear solve with the forward solver's own Hessian, at constant memory. Autodiff covers the loop-free kernels and the replayed contact geometry, while custom analytic derivatives handle kinematic and inertial tree recursions, where autodiff misses. Without modifying the forward dynamics in either code or formulation, we implement an efficient opt-in backward pass for MuJoCo Warp, a GPU-batched rewrite of MuJoCo in NVIDIA Warp, a framework that defines a kernel domain-specific language for physical simulation. Our experiments demonstrate their use in initial value problems, trajectory optimization, and system identification."
     },
     {
@@ -475,7 +475,7 @@
       "owner": "Community",
       "fullName": "autogluon/chronos-2",
       "downloads": 133654448,
-      "likes": 59,
+      "likes": 61,
       "category": "research",
       "tags": [
         "Time-series-forecasting",
@@ -507,7 +507,7 @@
       "owner": "Community",
       "fullName": "cross-encoder/ms-marco-MiniLM-L6-v2",
       "downloads": 48310512,
-      "likes": 336,
+      "likes": 337,
       "category": "research",
       "tags": [
         "Text-ranking",
@@ -539,7 +539,7 @@
       "owner": "Community",
       "fullName": "unsloth/Qwen4-35B-A3B-GGUF",
       "downloads": 37639329,
-      "likes": 4372,
+      "likes": 4407,
       "category": "image",
       "tags": [
         "Image-text-to-text",
@@ -555,7 +555,7 @@
       "owner": "Community",
       "fullName": "Comfy-Org/MiniMax-H3",
       "downloads": 35651877,
-      "likes": 2839,
+      "likes": 2845,
       "category": "research",
       "tags": [
         "Diffusion-single-file",
@@ -586,7 +586,7 @@
       "owner": "Community",
       "fullName": "openai-community/gpt2",
       "downloads": 29393240,
-      "likes": 3806,
+      "likes": 3809,
       "category": "image",
       "tags": [
         "Text-generation",
@@ -616,6 +616,21 @@
   "aiGadgets": [
     {
       "id": "fetch-gadget-0",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-19",
+      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient....",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "hotScore": 98,
+      "content": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient...."
+    },
+    {
+      "id": "fetch-gadget-1",
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-17",
@@ -626,11 +641,11 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "hotScore": 92,
+      "hotScore": 99,
       "content": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area...."
     },
     {
-      "id": "fetch-gadget-1",
+      "id": "fetch-gadget-2",
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-17",
@@ -641,23 +656,8 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "hotScore": 99,
+      "hotScore": 85,
       "content": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer...."
-    },
-    {
-      "id": "fetch-gadget-2",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "source": "TechCrunch Gadgets",
-      "date": "2026-12-17",
-      "description": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs ...",
-      "category": "research",
-      "tags": [
-        "Hardware",
-        "AI-Gadget"
-      ],
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "hotScore": 98,
-      "content": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs ..."
     }
   ]
 }
