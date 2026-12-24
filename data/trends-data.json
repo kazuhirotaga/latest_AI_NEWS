@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T03:52:26.240Z",
+  "updatedAt": "2026-12-24T17:58:46.030Z",
   "githubProjects": [
     {
       "id": "fetch-repo-1209966933",
       "name": "rea",
       "owner": "morluto",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 509078,
-      "forks": 121222,
+      "stars": 509746,
+      "forks": 121280,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -23,8 +23,8 @@
       "name": "openclaw",
       "owner": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 396688,
-      "forks": 83280,
+      "stars": 396731,
+      "forks": 83281,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -40,8 +40,8 @@
       "name": "superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 342963,
-      "forks": 30361,
+      "stars": 343232,
+      "forks": 30383,
       "language": "Shell",
       "category": "agent",
       "tags": [
@@ -57,8 +57,8 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "description": "The agent that grows with you",
-      "stars": 275796,
-      "forks": 63197,
+      "stars": 275922,
+      "forks": 63267,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -74,8 +74,8 @@
       "name": "firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 223509,
-      "forks": 11653,
+      "stars": 223698,
+      "forks": 11664,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -91,8 +91,8 @@
       "name": "n8n",
       "owner": "n8n-io",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 215194,
-      "forks": 61971,
+      "stars": 215376,
+      "forks": 61980,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -108,8 +108,8 @@
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188699,
-      "forks": 45763,
+      "stars": 188713,
+      "forks": 45756,
       "language": "Python",
       "category": "llm",
       "tags": [
@@ -125,8 +125,8 @@
       "name": "prompts.chat",
       "owner": "f",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 180724,
-      "forks": 22905,
+      "stars": 180939,
+      "forks": 22917,
       "language": "MDX",
       "category": "llm",
       "tags": [
@@ -142,8 +142,8 @@
       "name": "stable-diffusion-webui",
       "owner": "AUTOMATIC1111",
       "description": "Stable Diffusion web UI",
-      "stars": 165492,
-      "forks": 30356,
+      "stars": 165497,
+      "forks": 30344,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -159,8 +159,8 @@
       "name": "dify",
       "owner": "langgenius",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163610,
-      "forks": 25953,
+      "stars": 163661,
+      "forks": 25967,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -176,8 +176,8 @@
       "name": "open-webui",
       "owner": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161879,
-      "forks": 23457,
+      "stars": 161954,
+      "forks": 23465,
       "language": "Svelte",
       "category": "llm",
       "tags": [
@@ -193,8 +193,8 @@
       "name": "JavaGuide",
       "owner": "Snailclimb",
       "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-      "stars": 159974,
-      "forks": 46048,
+      "stars": 159989,
+      "forks": 46045,
       "language": "JavaScript",
       "category": "research",
       "tags": [
@@ -210,8 +210,8 @@
       "name": "spec-kit",
       "owner": "github",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 156716,
-      "forks": 14052,
+      "stars": 156774,
+      "forks": 14053,
       "language": "Python",
       "category": "research",
       "tags": [
@@ -227,8 +227,8 @@
       "name": "ComfyUI",
       "owner": "Comfy-Org",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 152738,
-      "forks": 18456,
+      "stars": 152869,
+      "forks": 18462,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -244,8 +244,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 151128,
-      "forks": 25375,
+      "stars": 151153,
+      "forks": 25382,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -260,194 +260,195 @@
   "aiNews": [
     {
       "id": "fetch-paper-0",
-      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
       "source": "arXiv.org",
       "date": "2026-12-23",
-      "description": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured conditions. Gene dependencies are natural...",
-      "category": "tooling",
+      "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alo...",
+      "category": "agent",
       "tags": [
-        "Research"
+        "Research",
+        "Agent"
       ],
-      "url": "http://arxiv.org/abs/2612.38866v1",
-      "hotScore": 85,
-      "content": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured conditions. Gene dependencies are naturally represented as graphs: coexpression and functional relations let graph models transfer observed effects, yet sparse training or graph support weakens extrapolation. Pretrained representations provide complementary knowledge, but may perturb reliable graph responses in the current context. Thus, for each unmeasured condition, the model must decide whether semantic information should correct the graph prediction and by how much without observing its response. We propose Graph-grounded Semantic Routing (GSR), a framework for single-cell perturbation prediction. GSR builds a topology-aware graph response, maps frozen text-derived semantics through a zero-initialized translator to a candidate perturbation-track residual, and uses a label-free Evidence Gate for bounded condition-wise admission. To our knowledge, GSR is the first perturbation-prediction framework to make graph-semantic reliability explicit, label-free, and auditable at the condition level. Across six benchmark datasets evaluated with Systema, GSR has the highest three-seed mean 20-DE correlation, with relative gains of up to 67.5% over the strongest non-GSR baseline. Analyses show that reliability varies by condition and that unconditional semantic admission can degrade prediction."
+      "url": "http://arxiv.org/abs/2612.39769v1",
+      "hotScore": 83,
+      "content": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think."
     },
     {
       "id": "fetch-paper-1",
-      "title": "ST-EVO: Towards Generative Spatio-Temporal Evolution of Multi-Agent Communication Topologies",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
       "source": "arXiv.org",
-      "date": "2026-02-16",
-      "description": "LLM-powered Multi-Agent Systems (MAS) have emerged as an effective approach towards collaborative intelligence, and have attracted wide research interests. Among them, ``self-evolving'' MAS, treated as a more flexible and powerful technical...",
-      "category": "agent",
+      "date": "2026-12-23",
+      "description": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remain...",
+      "category": "tooling",
       "tags": [
-        "Research",
-        "Agent"
+        "Research"
       ],
-      "url": "http://arxiv.org/abs/2602.14681v6",
-      "hotScore": 85,
-      "content": "LLM-powered Multi-Agent Systems (MAS) have emerged as an effective approach towards collaborative intelligence, and have attracted wide research interests. Among them, ``self-evolving'' MAS, treated as a more flexible and powerful technical route, can construct task-adaptive workflows or communication topologies, instead of relying on a predefined static structue template. Current self-evolving MAS mainly focus on Spatial Evolving or Temporal Evolving paradigm, which only considers the single dimension of evolution and does not fully incentivize LLMs' collaborative capability. In this work, we start from a novel Spatio-Temporal perspective by proposing ST-EVO, which supports dialogue-wise communication scheduling with a compact yet powerful flow-matching based Scheduler. To make precise Spatio-Temporal scheduling, ST-EVO can also perceive the uncertainty of MAS, and possesses self-feedback ability to learn from accumulated experience. Extensive experiments on nine benchmarks demonstrate the state-of-the-art performance of ST-EVO, achieving about 5%--25% accuracy improvement."
+      "url": "http://arxiv.org/abs/2612.39768v1",
+      "hotScore": 84,
+      "content": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions."
     },
     {
       "id": "fetch-paper-2",
-      "title": "Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions",
-      "source": "arXiv.org",
-      "date": "2025-04-28",
-      "description": "Societal cognitive overload, driven by the deluge of information and complexity in the AI age, poses a critical challenge to human well-being and societal resilience. This paper argues that mitigating cognitive overload is not only essentia...",
-      "category": "research",
-      "tags": [
-        "Research"
-      ],
-      "url": "http://arxiv.org/abs/2504.19990v2",
-      "hotScore": 84,
-      "content": "Societal cognitive overload, driven by the deluge of information and complexity in the AI age, poses a critical challenge to human well-being and societal resilience. This paper argues that mitigating cognitive overload is not only essential for improving present-day life but also a crucial prerequisite for navigating the potential risks of advanced AI, including existential threats. We examine how AI exacerbates cognitive overload through various mechanisms, including information proliferation, algorithmic manipulation, automation anxieties, deregulation, and the erosion of meaning. The paper reframes the AI safety debate to center on cognitive overload, highlighting its role as a bridge between near-term harms and long-term risks. It concludes by discussing potential institutional adaptations, research directions, and policy considerations that arise from adopting an overload-resilient perspective on human-AI alignment, suggesting pathways for future exploration rather than prescribing definitive solutions."
-    },
-    {
-      "id": "fetch-paper-3",
-      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "source": "arXiv.org",
       "date": "2026-12-23",
-      "description": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields lower Winkler scores than grouping them...",
-      "category": "research",
-      "tags": [
-        "Research"
-      ],
-      "url": "http://arxiv.org/abs/2612.38862v1",
-      "hotScore": 90,
-      "content": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields lower Winkler scores than grouping them into the same number of calendar bins. Experiments compare calibrators for the Conformal Interval State-Space Network (CISSN) on identical forecast errors across six public datasets. Matched calendar bins scored lower in all 14 settings where daily error profiles stayed stable across the two calibration halves. Those settings spanned three series and included DLinear and PatchTST-lite forecasts. These findings are descriptive because the stability threshold followed inspection of the comparisons and the evaluation reused test splits. State clusters were also evaluated against flat conformal intervals of constant width for each lead and channel. At horizon H=336 and nominal coverage 0.90, relative score changes were -1.07% for Electricity Consuming Load (ECL) forecasts issued at the same hour each day and -23.1% for solar power (Solar) forecasts. Coverage fell from 0.894 to 0.890 on ECL and from 0.856 to 0.838 on Solar. For ECL forecasts issued across all hours at H=336, flat calibration over both calibration halves gave the lowest score. A quantile regret decomposition explains how encoding calendar phase alone can beat flat calibration."
-    },
-    {
-      "id": "fetch-paper-4",
-      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
-      "source": "arXiv.org",
-      "date": "2026-12-23",
-      "description": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops. Under the Bi...",
+      "description": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a brow...",
       "category": "agent",
       "tags": [
         "Research",
         "Agent"
       ],
-      "url": "http://arxiv.org/abs/2612.38860v1",
-      "hotScore": 83,
-      "content": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops. Under the Bitter Lesson, general setups overtake specialized algorithms as models scale, yet it remains open whether this holds in retrosynthesis, a domain with no cheap local execution oracle. We compare Freehand, a minimal coding-agent shell with only Python, RDKit, stock lookup and no chemistry prompt or templates, and Freehand+MLP, which adds one single-step multilayer perceptron reaction predictor, against zero-tool prompting, classical search and two published LLM harnesses, AND-OR Tree Search (AOT*) and template-guided route repair (RetroGraft). We evaluate every planner on URSA-expert-2026, a benchmark of 100 previously unsynthesized drug-like molecules, and on an additional held-out set of 100 clinical candidates and agrochemicals. All planners run in network-isolated environments without evaluator access; routes are scored after planning finishes and cross-checked with two independent forward predictors. On strong models, Freehand beats AOT* by 16 to 29 percentage points on first-route plausibility (Solv-2@1) at fourfold lower estimated API spend, and matches or beats RetroGraft with shorter routes, higher stereochemical fidelity and stronger forward recovery while winning by 16 to 18 points on the additional set ($p &lt; 0.001$). In our runs, AOT* rejected a passing GPT-6.3 Astra route on 10 of 100 targets and returned a failing one. By contrast, when we ran RetroGraft's template verifier on failing Freehand routes, it accepted 89% of them, explaining why RetroGraft stops repair early on flawed drafts. Only local classical search (RetroChimera-Retro*, 26% @1, 45% @10) still matches frontier minimal shells at zero API cost."
+      "url": "http://arxiv.org/abs/2612.39766v1",
+      "hotScore": 86,
+      "content": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/"
     },
     {
-      "id": "fetch-paper-5",
-      "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+      "id": "fetch-paper-3",
+      "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
       "source": "arXiv.org",
-      "date": "2026-12-18",
-      "description": "Masked diffusion language models parallelize generation across positions, yet trail autoregressive (AR) models at equal training tokens and degrade when emitting multiple tokens per step. Both costs stem from known properties: masked-diffus...",
-      "category": "image",
-      "tags": [
-        "Research",
-        "ImageGen"
-      ],
-      "url": "http://arxiv.org/abs/2612.30417v2",
-      "hotScore": 82,
-      "content": "Masked diffusion language models parallelize generation across positions, yet trail autoregressive (AR) models at equal training tokens and degrade when emitting multiple tokens per step. Both costs stem from known properties: masked-diffusion training averages the AR loss over all decoding orders, and parallel emission errs by at least its conditional multi-information. We introduce DiffAR to separate encoding from emission within an AR architecture. A bidirectional encoder represents each masked block in parallel, and a causal decoder emits tokens sequentially under a dual-stream objective pairing denoising with exact next-token supervision. At 1B, DiffAR matches GPT-1B on a six-task average while decoding 1.97x faster under block refresh, and token refresh on the same weights outperforms GPT-1B. At 16B and equal tokens, this lead transfers across pretraining and midtraining. Midtraining closes the MMLU gap and brings block refresh to six-task parity with AR. Separating parallel encoding from exact emission lets one model trade test-time compute for accuracy."
-    },
-    {
-      "id": "fetch-paper-6",
-      "title": "TAS-Prune: Improving the Chain-of-Thought Compressibility of Pruned Reasoning Models via Thought-Aware Structured Prune",
-      "source": "arXiv.org",
-      "date": "2026-10-25",
-      "description": "Large reasoning models are costly to serve due to both their large parameter counts and the long chains of thought (CoTs) they generate. Weight pruning reduces the computational cost per token but can inadvertently lengthen reasoning traces...",
+      "date": "2026-11-05",
+      "description": "The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposits. The validation of the latest version of AlphaFold2 with the same hig...",
       "category": "research",
       "tags": [
         "Research"
       ],
-      "url": "http://arxiv.org/abs/2610.34336v2",
-      "hotScore": 89,
-      "content": "Large reasoning models are costly to serve due to both their large parameter counts and the long chains of thought (CoTs) they generate. Weight pruning reduces the computational cost per token but can inadvertently lengthen reasoning traces, even on problems solved correctly before and after pruning. These additional tokens can offset the efficiency gains from pruning. We attribute this limitation to the inability of conventional pruning criteria to distinguish channel contributions to concise and prolonged reasoning. We propose TAS-Prune, a structured weight pruning method for jointly reducing model size and CoT length without fine-tuning. TAS-Prune contrasts long and short correct solutions to the same problem and identifies MLP channels with distinct activation patterns across aligned stages of reasoning. It then uses gate gradients to estimate each channel's relative contribution to longer solutions. Within a fixed pruning budget, TAS-Prune preferentially removes channels favoring longer reasoning while protecting those with substantial contributions to correct reasoning and answer completion. This approach addresses both sources of inference cost through structured pruning alone."
+      "url": "http://arxiv.org/abs/2612.31601v2",
+      "hotScore": 94,
+      "content": "The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposits. The validation of the latest version of AlphaFold2 with the same highly permissive thresholds as in commonly used MolProbity software detected deviations in bond lengths and angles from expected values, and serious atomic clashes with van der Waals overlaps of at least 0.4 Angstroms in almost all predictions. These reality checks bring structural biology back to science and motivate new experimental methods for determining physically realistic structures. We state new open problems with verifiable conditions for protein folding prediction and invite big companies to make meaningful contributions to sustainable research. The latest version is maintained at http://kurlin.org/AlphaFold2-predictions.pdf."
+    },
+    {
+      "id": "fetch-paper-4",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "source": "arXiv.org",
+      "date": "2026-12-23",
+      "description": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request lea...",
+      "category": "agent",
+      "tags": [
+        "Research",
+        "Agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.39754v1",
+      "hotScore": 81,
+      "content": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always follow its operator, so controllability has to be tested directly."
+    },
+    {
+      "id": "fetch-paper-5",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "source": "arXiv.org",
+      "date": "2026-12-23",
+      "description": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bou...",
+      "category": "agent",
+      "tags": [
+        "Research",
+        "Agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.39749v1",
+      "hotScore": 91,
+      "content": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two."
+    },
+    {
+      "id": "fetch-paper-6",
+      "title": "Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning",
+      "source": "arXiv.org",
+      "date": "2026-05-11",
+      "description": "Large language model agents increasingly rely on external skills to solve complex tasks, where skills act as modular units that extend their capabilities beyond what parametric memory alone supports. Existing skill-based RL methods assume e...",
+      "category": "agent",
+      "tags": [
+        "Research",
+        "Agent"
+      ],
+      "url": "http://arxiv.org/abs/2605.10923v4",
+      "hotScore": 83,
+      "content": "Large language model agents increasingly rely on external skills to solve complex tasks, where skills act as modular units that extend their capabilities beyond what parametric memory alone supports. Existing skill-based RL methods assume external skills either accumulate as persistent guidance or internalized into the policy, eventually leading to zero-skill inference. We argue this assumption is overly restrictive, since with limited parametric capacity and uneven marginal contribution across skills, the optimal active skill set is non-monotonic, task- and stage-dependent. In this work, we propose SLIM, a framework of dynamic Skill LIfecycle Management for agentic reinforcement learning (RL), which dynamically updates the active external skill set as the policy evolves.Specifically, SLIM estimates each active skill's marginal external contribution through leave-one-skill-out validation, then applies three lifecycle operations: retaining high-value skills, retiring skills whose contribution becomes negligible after sufficient exposure, and expanding the skill bank when persistent failures reveal missing capability coverage. Experiments show that SLIM outperforms the best baselines by an average of 7.1\\% points across ALFWorld and SearchQA. Results further indicate that policy learning and external skill retention are not mutually exclusive: some skills are absorbed into the policy, while others continue to provide external value, supporting SLIM as a more general paradigm for skill-based agentic RL."
     },
     {
       "id": "fetch-paper-7",
-      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
       "source": "arXiv.org",
       "date": "2026-12-23",
-      "description": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, ...",
-      "category": "llm",
+      "description": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five chan...",
+      "category": "research",
       "tags": [
-        "Research",
-        "LLM"
+        "Research"
       ],
-      "url": "http://arxiv.org/abs/2612.38845v1",
-      "hotScore": 80,
-      "content": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, whereas SymbolicLight V2 (arXiv:2609.09772) lowered fixed-checkpoint FPGA/ARM energy while trailing a same-budget dense GPT-2 194M control by ~18% in perplexity. We present SymbolicLight V3 (197.45M parameters), a natively pre-trained three-site activation-sparse dual-path architecture addressing both gaps. UnitRMSNorm ($\\mathbb{E}[γ_{\\mathrm{eff}}^2]\\equiv 1$) paired with continuous $2\\times$ FirmShrink removes STE mismatch and large-signal bias while establishing an analytical Gaussian sparsity fixed point without $L_1$ penalties. Each block runs RoPE, QK-RMSNorm, and causal Softmax local attention ($W=256+4$ anchors) in parallel with causal $\\mathrm{Conv1d}(k=4)$ and an output-gated Griffin RG-LRU in $O(1)$ state, covering 92.19% of backbone linear weights across 17 tied-embedding layers. Across 1.0B ablations, a 4.0B comparison, and 50.0B-token WSD pre-training plus 80M chat SFT on a shared 48K tokenizer, SymbolicLight V3 skips 59.94% of backbone weights at 50.0B (64.26 MB/token active INT8 read) and improves over a matched-recipe 50.0B dense GPT-2 194M baseline in 11-domain PPL (35.53 vs. 37.82), bits per byte (1.3612 vs. 1.3763), 12,450-item commonsense accuracy (39.25% vs. 38.88%), and 768-item procedural reasoning (35.81% vs. 32.55%), while limiting zero-calibration NVFP4 change at $253\\times$ overtraining to +2.38% (vs. +308.63% in GPT-2 194M). Co-designed kernels reach 65.49 tok/s on ROCK 5T ARM (17.99 GB/s dense-equivalent), 419.7 INT8 / 494.7 FP4 tok/s on GTX 1060 ($4.50\\times$ at 4K), and 1,806.6 GB/s (1.5B backbone) plus 1,400.7 tok/s ($9.26\\times$ at 4K) on RTX 5090."
+      "url": "http://arxiv.org/abs/2612.39747v1",
+      "hotScore": 87,
+      "content": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58.6% on one release and falls from 93.7% to 23.6% on another. The sign depends on when the held-out attacks were captured, and one release is almost unaffected, so leaky results cannot be corrected afterwards. On our main testbed, tree ensembles exploit the leak under every input transform we tried, and neural models only under a quantile transform. Fixing the leak does not remove the capture schedule: benign traffic recorded during attacks remains distinguishable in four of the six releases, and detectors exploit this in two. We contribute a leak checker, a reporting checklist and a leak-free unseen-attack baseline for the testbed."
     },
     {
-      "id": "fetch-hf-2612.38896",
-      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "id": "fetch-hf-2612.37874",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
       "source": "Hugging Face Daily",
-      "date": "2026-12-22",
-      "description": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietar...",
-      "category": "agent",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2612.38896",
-      "hotScore": 90,
-      "content": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what should have been done, and the agent is trained to follow. In context distillation (CD) and on-policy context distillation (OPCD), the teacher is the same model conditioned on experience summarized from the trajectories. We find that this recipe works well on some benchmarks but delivers limited gains on others, and we trace the shortfall to the trajectories. The deployed agent that collected them is weak, so few episodes reach the later stages of a task, and the training data hold few steps from them. For example, on a shopping task, few episodes reach a product page, so the trained agent does not learn what to do there, such as choosing options and placing the order. We call the first stage that few episodes reach the bottleneck. We propose CDUP (Context Distillation with bottleneck UPsampling), a simple and effective recipe that has an LM agent segment the trajectories into task stages, locates the bottleneck from the share of episodes reaching each stage, and upsamples the steps from it onward at a fixed ratio. On WebShop, CDUP improves success over CD by 16.4 percentage points with Llama-3.2-3B and 3.1 with Qwen2.5-3B, and on ScienceWorld by 16.9 and 9.9. Bottleneck upsampling also raises WebShop success under OPCD and with an external expert teacher."
-    },
-    {
-      "id": "fetch-hf-2612.35478",
-      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-20",
-      "description": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale t...",
+      "date": "2026-12-21",
+      "description": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules t...",
       "category": "tooling",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.35478",
-      "hotScore": 89,
-      "content": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent features of a frozen multi-view backbone, amortizing per-view representation computation so that per-pair decoding reduces to lightweight coarse feature matching and local convolutional refinement. Second, we resolve the efficiency bottleneck of dense bundle adjustment by exploiting a regular view graph over regular 2D pixel grids rather than irregular point tracks. By anchoring tracks to source rays, dense warps enter the optimization directly without keypoint quantization or track merging, and millions of depth variables are marginalized in parallel within milliseconds. DMap achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@1^circ to 88.6% on ETH3D. Code will be available at https://github.com/cvg/dmap."
+      "url": "https://huggingface.co/papers/2612.37874",
+      "hotScore": 90,
+      "content": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for Combinatorial Optimization (NCA-CO), in which each variable updates its state based on its neighbors' states using a small neural network shared across the graph. To train this neural rule without labels, we optimize the expected objective value at the end of a multi-step rollout, allowing worsening moves that contribute to a lower final energy. Across seven benchmarks, NCA-CO achieves the best or joint-best result in 20 of 21 time-matched comparisons with the baselines. The learned rule also transfers better to unseen graph families than other neural solvers. Code and pretrained models: https://github.com/Idriss-Malek/NCACO"
     },
     {
-      "id": "fetch-hf-2612.38228",
-      "title": "Gated and Higher-Rank Delta Learning",
+      "id": "fetch-hf-2612.35372",
+      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
       "source": "Hugging Face Daily",
-      "date": "2026-12-22",
-      "description": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta L...",
-      "category": "research",
-      "tags": [
-        "Hugging Face",
-        "Paper"
-      ],
-      "url": "https://huggingface.co/papers/2612.38228",
-      "hotScore": 88,
-      "content": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by γ_l=1-η_lλ_l. DDL-2 jointly corrects the r most recent predictions with an update of rank at most r. GDL-2 combines both extensions. For the resulting update, we derive a descent condition and the spectrum of the homogeneous operator. At a fixed pretraining budget, GDL-2 achieves the lowest LAMBADA perplexity when its learned window weights initially favor the current key. Initializing those weights equally gives the highest mean accuracy on BABILong QA1-QA5 with distractors. Rank-1 GDL leads on MQAR and StateBench. The trained models rely on directions that carry little energy. Across four windowed checkpoints, the leading singular component captures 95.8-98.7% of correction energy on average. Keeping only that component raises next-token loss on every tested window, even after we restore the original norm. A layer's influence can also persist as its write fades. Gating reduces the fraction of a write retained six layers later, yet skipping the source layer changes later updates by similar amounts with and without the gate."
-    },
-    {
-      "id": "fetch-hf-2612.37032",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "source": "Hugging Face Daily",
-      "date": "2026-12-21",
-      "description": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using meas...",
+      "date": "2026-12-20",
+      "description": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We presen...",
       "category": "image",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.37032",
-      "hotScore": 87,
-      "content": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations."
+      "url": "https://huggingface.co/papers/2612.35372",
+      "hotScore": 89,
+      "content": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speaker localization and speaking activity prediction. We further introduce MovieTalk, a 21.9-hour feature-film benchmark with frame-level annotations of on-screen speakers and off-screen speech. OmniSpeak outperforms multi-stage pipelines on all six localization benchmarks. A single model trained across datasets also matches or outperforms dataset-specific specialists on six of seven ASD benchmarks. Finally, a simple diarization pipeline built on OmniSpeak achieves the lowest or tied-lowest error on four of five audio-visual diarization benchmarks."
     },
     {
-      "id": "fetch-hf-2612.37536",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "id": "fetch-hf-2612.28568",
+      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
       "source": "Hugging Face Daily",
-      "date": "2026-12-21",
-      "description": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, struct...",
+      "date": "2026-12-16",
+      "description": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed ...",
       "category": "agent",
       "tags": [
         "Hugging Face",
         "Paper"
       ],
-      "url": "https://huggingface.co/papers/2612.37536",
+      "url": "https://huggingface.co/papers/2612.28568",
+      "hotScore": 88,
+      "content": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to 100%). The tag is part of the link's address: a link copied out of the answer kept it (10 of 10), as did the link on a shared-chat page in the owner's browser (3 of 3). When we pasted a full address into the chat and asked for it back, the returned link carried the tag in 5 of 5 asks in each of three arms (48% to 100% each): pages ChatGPT's agent had requested eight days earlier, pages with no matching request from ChatGPT-User, OAI-SearchBot or GPTBot in the available CDN logs, and addresses that answer 404. The same address in our own message carried no tag. So a tagged visit was not sufficient on its own to establish that ChatGPT cited the page or that its agent requested it; and since anyone can add the tag, it does not establish that ChatGPT displayed the link either. In the same setup, clicks from Claude's web app carried neither tag nor referrer (0 of 20 and 0 of 15 in two runs), and clicks from Perplexity (10) and Gemini (9) carried a referrer and no tag. All results are counts from one site, one account per assistant, one automated browser and a few days, and are descriptive."
+    },
+    {
+      "id": "fetch-hf-2612.38888",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-22",
+      "description": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forget...",
+      "category": "llm",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.38888",
+      "hotScore": 87,
+      "content": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations."
+    },
+    {
+      "id": "fetch-hf-2612.36801",
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "source": "Hugging Face Daily",
+      "date": "2026-12-21",
+      "description": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Bu...",
+      "category": "tooling",
+      "tags": [
+        "Hugging Face",
+        "Paper"
+      ],
+      "url": "https://huggingface.co/papers/2612.36801",
       "hotScore": 86,
-      "content": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment."
+      "content": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rigorous anonymization process, we release an analysis pipeline that characterizes the domain's distinctive statistical properties, including a strong popularity skew, marked seasonality, and a pronounced dominance of repeat purchases over item discovery. Furthermore, we provide a reproducible evaluation framework for sequential recommendation models, including a repeat-aware baseline, considering two complementary evaluation protocols. To demonstrate that our dataset indeed contains features suitable for designing novel B2B recommendation models, we conduct experiments with a two-stage hybrid re-ranking approach, FASER (Feature-Augmented Sequential Ranking). FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features, such as machine compatibility and purchase recency, can lead to marked performance gains over existing sequential baselines. All code is publicly available at https://github.com/Infraste03/B2B-Parts-Rec, and the dataset is archived on Zenodo at https://zenodo.org/records/19492687."
     }
   ],
   "hfModels": [
@@ -456,7 +457,7 @@
       "name": "all-MiniLM-L6-v2",
       "owner": "Community",
       "fullName": "sentence-transformers/all-MiniLM-L6-v2",
-      "downloads": 139086511,
+      "downloads": 137589996,
       "likes": 5970,
       "category": "llm",
       "tags": [
@@ -472,7 +473,7 @@
       "name": "chronos-2",
       "owner": "Community",
       "fullName": "autogluon/chronos-2",
-      "downloads": 129900670,
+      "downloads": 128969406,
       "likes": 67,
       "category": "research",
       "tags": [
@@ -488,7 +489,7 @@
       "name": "whisperkit-coreml",
       "owner": "Community",
       "fullName": "argmaxinc/whisperkit-coreml",
-      "downloads": 102817368,
+      "downloads": 102602733,
       "likes": 233,
       "category": "research",
       "tags": [
@@ -504,7 +505,7 @@
       "name": "ms-marco-MiniLM-L6-v2",
       "owner": "Community",
       "fullName": "cross-encoder/ms-marco-MiniLM-L6-v2",
-      "downloads": 47278777,
+      "downloads": 46734926,
       "likes": 338,
       "category": "research",
       "tags": [
@@ -520,8 +521,8 @@
       "name": "Qwen4-35B-A3B-GGUF",
       "owner": "Community",
       "fullName": "unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 42293579,
-      "likes": 4708,
+      "downloads": 43338531,
+      "likes": 4744,
       "category": "image",
       "tags": [
         "Image-text-to-text",
@@ -536,8 +537,8 @@
       "name": "MiniMax-H3",
       "owner": "Community",
       "fullName": "Comfy-Org/MiniMax-H3",
-      "downloads": 37406836,
-      "likes": 2874,
+      "downloads": 37921463,
+      "likes": 2877,
       "category": "research",
       "tags": [
         "Diffusion-single-file",
@@ -551,8 +552,8 @@
       "name": "bge-small-en-v1.5",
       "owner": "Community",
       "fullName": "BAAI/bge-small-en-v1.5",
-      "downloads": 37144735,
-      "likes": 594,
+      "downloads": 36690300,
+      "likes": 593,
       "category": "research",
       "tags": [
         "Feature-extraction",
@@ -567,8 +568,8 @@
       "name": "bge-m3",
       "owner": "Community",
       "fullName": "BAAI/bge-m3",
-      "downloads": 29400752,
-      "likes": 3711,
+      "downloads": 28619734,
+      "likes": 3712,
       "category": "research",
       "tags": [
         "Sentence-similarity",
@@ -583,8 +584,8 @@
       "name": "bert-base-uncased",
       "owner": "Community",
       "fullName": "google-bert/bert-base-uncased",
-      "downloads": 27705104,
-      "likes": 2855,
+      "downloads": 27762273,
+      "likes": 2853,
       "category": "research",
       "tags": [
         "Fill-mask",
@@ -599,8 +600,8 @@
       "name": "gpt2",
       "owner": "Community",
       "fullName": "openai-community/gpt2",
-      "downloads": 27619073,
-      "likes": 3810,
+      "downloads": 27135813,
+      "likes": 3811,
       "category": "image",
       "tags": [
         "Text-generation",
@@ -614,6 +615,21 @@
   "aiGadgets": [
     {
       "id": "fetch-gadget-0",
+      "title": "Dutch court bans sale of Meta &#8216;pervert glasses&#8217; citing public privacy risks",
+      "source": "TechCrunch Gadgets",
+      "date": "2026-12-24",
+      "description": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings....",
+      "category": "research",
+      "tags": [
+        "Hardware",
+        "AI-Gadget"
+      ],
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "hotScore": 88,
+      "content": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings...."
+    },
+    {
+      "id": "fetch-gadget-1",
       "title": "Tesla delivers its first Cybercab to a private customer",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-23",
@@ -624,11 +640,11 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "hotScore": 90,
+      "hotScore": 91,
       "content": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle me..."
     },
     {
-      "id": "fetch-gadget-1",
+      "id": "fetch-gadget-2",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-23",
@@ -639,11 +655,11 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "hotScore": 93,
+      "hotScore": 97,
       "content": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro...."
     },
     {
-      "id": "fetch-gadget-2",
+      "id": "fetch-gadget-3",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "source": "TechCrunch Gadgets",
       "date": "2026-12-22",
@@ -654,7 +670,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "hotScore": 99,
+      "hotScore": 98,
       "content": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model...."
     }
   ]
