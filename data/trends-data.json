@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T03:51:29.705Z",
+  "updatedAt": "2027-01-02T17:37:06.488Z",
   "githubProjects": [
     {
       "id": "fetch-repo-1209966933",
       "name": "rea",
       "owner": "morluto",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 519655,
-      "forks": 122575,
+      "stars": 520484,
+      "forks": 122673,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -23,8 +23,8 @@
       "name": "openclaw",
       "owner": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 397274,
-      "forks": 83372,
+      "stars": 397316,
+      "forks": 83375,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -40,8 +40,8 @@
       "name": "superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 347039,
-      "forks": 30756,
+      "stars": 347320,
+      "forks": 30782,
       "language": "Shell",
       "category": "agent",
       "tags": [
@@ -57,8 +57,8 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "description": "The agent that grows with you",
-      "stars": 278836,
-      "forks": 64166,
+      "stars": 279001,
+      "forks": 64230,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -74,8 +74,8 @@
       "name": "firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 228466,
-      "forks": 11928,
+      "stars": 229145,
+      "forks": 11971,
       "language": "TypeScript",
       "category": "agent",
       "tags": [
@@ -91,8 +91,8 @@
       "name": "n8n",
       "owner": "n8n-io",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 216252,
-      "forks": 62091,
+      "stars": 216306,
+      "forks": 62103,
       "language": "TypeScript",
       "category": "research",
       "tags": [
@@ -108,8 +108,8 @@
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188881,
-      "forks": 45740,
+      "stars": 188885,
+      "forks": 45739,
       "language": "Python",
       "category": "llm",
       "tags": [
@@ -125,8 +125,8 @@
       "name": "prompts.chat",
       "owner": "f",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 181948,
-      "forks": 22994,
+      "stars": 181976,
+      "forks": 22999,
       "language": "MDX",
       "category": "llm",
       "tags": [
@@ -142,8 +142,8 @@
       "name": "stable-diffusion-webui",
       "owner": "AUTOMATIC1111",
       "description": "Stable Diffusion web UI",
-      "stars": 165533,
-      "forks": 30321,
+      "stars": 165535,
+      "forks": 30317,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -159,8 +159,8 @@
       "name": "dify",
       "owner": "langgenius",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 164098,
-      "forks": 26095,
+      "stars": 164125,
+      "forks": 26108,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -176,8 +176,8 @@
       "name": "open-webui",
       "owner": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 162697,
-      "forks": 23557,
+      "stars": 162750,
+      "forks": 23562,
       "language": "Svelte",
       "category": "llm",
       "tags": [
@@ -193,8 +193,8 @@
       "name": "JavaGuide",
       "owner": "Snailclimb",
       "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-      "stars": 160160,
-      "forks": 46020,
+      "stars": 160171,
+      "forks": 46019,
       "language": "JavaScript",
       "category": "agent",
       "tags": [
@@ -210,8 +210,8 @@
       "name": "spec-kit",
       "owner": "github",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 157946,
-      "forks": 14157,
+      "stars": 158032,
+      "forks": 14170,
       "language": "Python",
       "category": "research",
       "tags": [
@@ -227,8 +227,8 @@
       "name": "ComfyUI",
       "owner": "Comfy-Org",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 154320,
-      "forks": 18690,
+      "stars": 154436,
+      "forks": 18715,
       "language": "Python",
       "category": "image",
       "tags": [
@@ -244,8 +244,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 151442,
-      "forks": 25434,
+      "stars": 151452,
+      "forks": 25430,
       "language": "Python",
       "category": "agent",
       "tags": [
@@ -285,7 +285,7 @@
         "LLM"
       ],
       "url": "http://arxiv.org/abs/2612.41139v2",
-      "hotScore": 83,
+      "hotScore": 87,
       "content": "AI-generated text, even when it carries the same meaning as a human-written one, often exhibits an uncanny divergence from it, which manifests as incongruous shorthand, peculiar framing, formulaic sentence structures, sycophantic hedging, gratuitous details, etc. Such stylistically distinct text can overload a cold reader trying to decipher its meaning (if any). Practitioners loosely call this distinct quality of AI-generated prose slop. Several commercial tools claim to detect AI-generated slop, but we demonstrate that the scores of these black-box detectors can be unreliable. We argue that such detection attempts are fundamentally flawed as slop is not an intrinsic property of an input text that can be quantified on a standalone basis; rather, slop depends on the perceived mismatch in the linguistic fingerprints between the passage and the conventions of its intended setting. Thus, detecting and quantifying slop requires an explicit reference corpus for the relevant domain and task to serve as a baseline, to give interpretable scores and clear actionable insights on how to rewrite the input. To this end, we introduce Deslopper, an interpretable, training-free, end-to-end framework for detecting, quantifying and removing slop from LLM outputs. By decoupling linguistic style from semantics, Deslopper builds a target linguistic profile for a given domain and task from a clean reference corpus (such as pre-LLM papers) by extracting over 150 stylometric features. Given an input text, Deslopper projects it into this feature space, identifies where it diverges from the reference corpus, quantifies the divergence and constructs targeted prompts to iteratively revise those passages while ensuring no change in semantics. Through extensive testing, we show that Deslopper can identify systematic stylometric differences and rewrite the slop text as close as possible to the reference style."
     },
     {
@@ -300,7 +300,7 @@
         "Agent"
       ],
       "url": "http://arxiv.org/abs/2611.16728v4",
-      "hotScore": 94,
+      "hotScore": 82,
       "content": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MED's average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. On the five physical robots, pretraining raises the out-of-distribution success rate from 16% to 53%. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io."
     },
     {
@@ -315,7 +315,7 @@
         "Agent"
       ],
       "url": "http://arxiv.org/abs/2612.51184v1",
-      "hotScore": 93,
+      "hotScore": 86,
       "content": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior."
     },
     {
@@ -329,7 +329,7 @@
         "Research"
       ],
       "url": "http://arxiv.org/abs/2604.23588v2",
-      "hotScore": 86,
+      "hotScore": 85,
       "content": "Reports often print a table together with a total for every row, a total for every column and a grand total. We ask what failed sums say about where the mistakes are, when entries and totals can both be wrong. We assume that the correct table adds up exactly, without rounding, and that a correction may replace any printed number by any real number, including a negative one. We look for the shortest lists of corrections that make the table add up. We give a formula for their length and describe when there is only one shortest list. A shortest list need not be the true one, even if it is the only one, because mistakes can cancel in part. Count the row totals as a further column and the column totals as a further row, with the grand total where the two meet. Suppose that the positions of the mistakes are fixed and that their sizes are random with a joint probability density. Then, with probability one, the true corrections are the only shortest list exactly when no three wrong numbers occupy three corners of a rectangle formed by two rows and two columns."
     },
     {
@@ -343,7 +343,7 @@
         "Research"
       ],
       "url": "http://arxiv.org/abs/2612.51164v1",
-      "hotScore": 93,
+      "hotScore": 91,
       "content": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude."
     },
     {
@@ -358,7 +358,7 @@
         "LLM"
       ],
       "url": "http://arxiv.org/abs/2604.23577v2",
-      "hotScore": 83,
+      "hotScore": 89,
       "content": "Several language models can be asked in turn until an error-free check accepts an answer or the chosen sequence ends. The expected cost depends on how often the models fail on the same question, which their separate success rates do not in general determine. We suppose that these rates are all that is known about the successes. Each model has a known positive price, the same for every question, and a known nonnegative loss is paid if no model asked solves the question. We study sequences that are fixed in advance for all questions, ask each model at most once and may be empty. We determine the exact range of the expected cost of every sequence. One pattern of failures gives every sequence its highest expected cost, called its guaranteed cost: a model solves every question that a model with an equal or lower success rate solves. Once the models are sorted, a known algorithm finds a sequence with the lowest guaranteed cost and rising success rates in linear time. If this sequence is not empty, we bound the share of questions that it can leave unsolved. The bound is the best possible one that uses only the number of its models and the ratio of its first price to the loss."
     },
     {
@@ -372,7 +372,7 @@
         "Research"
       ],
       "url": "http://arxiv.org/abs/2612.51148v1",
-      "hotScore": 91,
+      "hotScore": 86,
       "content": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian."
     },
     {
@@ -457,8 +457,8 @@
       "name": "all-MiniLM-L6-v2",
       "owner": "Community",
       "fullName": "sentence-transformers/all-MiniLM-L6-v2",
-      "downloads": 126215857,
-      "likes": 6037,
+      "downloads": 124529889,
+      "likes": 6023,
       "category": "llm",
       "tags": [
         "Sentence-similarity",
@@ -473,8 +473,8 @@
       "name": "chronos-2",
       "owner": "Community",
       "fullName": "autogluon/chronos-2",
-      "downloads": 120156880,
-      "likes": 95,
+      "downloads": 118856905,
+      "likes": 88,
       "category": "research",
       "tags": [
         "Time-series-forecasting",
@@ -489,8 +489,8 @@
       "name": "whisperkit-coreml",
       "owner": "Community",
       "fullName": "argmaxinc/whisperkit-coreml",
-      "downloads": 100748776,
-      "likes": 254,
+      "downloads": 101880962,
+      "likes": 244,
       "category": "research",
       "tags": [
         "Automatic-speech-recognition",
@@ -505,8 +505,8 @@
       "name": "Qwen4-35B-A3B-GGUF",
       "owner": "Community",
       "fullName": "unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 53237403,
-      "likes": 5560,
+      "downloads": 54443922,
+      "likes": 5535,
       "category": "image",
       "tags": [
         "Image-text-to-text",
@@ -521,8 +521,8 @@
       "name": "ms-marco-MiniLM-L6-v2",
       "owner": "Community",
       "fullName": "cross-encoder/ms-marco-MiniLM-L6-v2",
-      "downloads": 42946827,
-      "likes": 369,
+      "downloads": 42332541,
+      "likes": 352,
       "category": "research",
       "tags": [
         "Text-ranking",
@@ -537,8 +537,8 @@
       "name": "MiniMax-H3",
       "owner": "Community",
       "fullName": "Comfy-Org/MiniMax-H3",
-      "downloads": 40794341,
-      "likes": 2956,
+      "downloads": 41068475,
+      "likes": 2948,
       "category": "research",
       "tags": [
         "Diffusion-single-file",
@@ -552,8 +552,8 @@
       "name": "bge-small-en-v1.5",
       "owner": "Community",
       "fullName": "BAAI/bge-small-en-v1.5",
-      "downloads": 34085052,
-      "likes": 619,
+      "downloads": 33697628,
+      "likes": 607,
       "category": "research",
       "tags": [
         "Feature-extraction",
@@ -568,8 +568,8 @@
       "name": "bert-base-uncased",
       "owner": "Community",
       "fullName": "google-bert/bert-base-uncased",
-      "downloads": 28317428,
-      "likes": 2879,
+      "downloads": 28032009,
+      "likes": 2863,
       "category": "research",
       "tags": [
         "Fill-mask",
@@ -584,8 +584,8 @@
       "name": "Wan-2.2",
       "owner": "Community",
       "fullName": "Comfy-Org/Wan-2.2",
-      "downloads": 26326132,
-      "likes": 1171,
+      "downloads": 26982881,
+      "likes": 1163,
       "category": "image",
       "tags": [
         "Image-to-video",
@@ -596,19 +596,19 @@
       "hotScore": 84
     },
     {
-      "id": "fetch-model-openai-community--gpt2",
-      "name": "gpt2",
+      "id": "fetch-model-AtomicChat--Qwen4-35B-A3B-Uncensored-GGUF",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
       "owner": "Community",
-      "fullName": "openai-community/gpt2",
-      "downloads": 23854738,
-      "likes": 3845,
+      "fullName": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 23251564,
+      "likes": 5608,
       "category": "image",
       "tags": [
-        "Text-generation",
-        "Transformers",
-        "Pytorch"
+        "Image-text-to-text",
+        "Gguf",
+        "Safetensors"
       ],
-      "url": "https://huggingface.co/openai-community/gpt2",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "hotScore": 82
     }
   ],
@@ -625,7 +625,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "hotScore": 86,
+      "hotScore": 88,
       "content": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026...."
     },
     {
@@ -640,7 +640,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-      "hotScore": 87,
+      "hotScore": 93,
       "content": "Geothermal power made big strides in the past year, setting it up for a big 2027...."
     },
     {
@@ -655,7 +655,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "hotScore": 87,
+      "hotScore": 92,
       "content": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years...."
     },
     {
@@ -670,7 +670,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "hotScore": 97,
+      "hotScore": 98,
       "content": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund ..."
     },
     {
@@ -685,7 +685,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "hotScore": 97,
+      "hotScore": 89,
       "content": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plan..."
     },
     {
@@ -700,7 +700,7 @@
         "AI-Gadget"
       ],
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "hotScore": 94,
+      "hotScore": 90,
       "content": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments...."
     }
   ]
